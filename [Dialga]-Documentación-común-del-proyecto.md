@@ -15,8 +15,7 @@ Cada equipo tendrá un representante para realizar las tareas comunes que se des
 
 El repositorio se va a dividir en ramas, de forma que quedaría:
 
-
-[Imagen 1]: Gráfica de cómo quedarían las ramas de todos los equipos.
+![Gráfica de cómo quedarían las ramas de todos los equipos](https://github.com/decide-dialga/decide/blob/master/resources/Branches.png)
 
 - **master**: Nadie podrá realizar commits directamente en esta rama. Únicamente se permitirán *Pull Requests* desde la rama develop una vez que se estabilicen todos los cambios.
 - **develop**: Rama para concentrar todos los cambios de los distintos equipos. Una vez se estabilicen pasaran a la rama master para posteriormente realizar una nueva versión.
@@ -25,9 +24,7 @@ El repositorio se va a dividir en ramas, de forma que quedaría:
 - **postproc**: Rama específica para el equipo de post procesado. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
 - **vis**: Rama específica para el equipo de visualización. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
 
-
-
-[Imagen 2]: Ejemplo del desarrollo centrado en el equipo de autorización habiendo realizado dos nuevas funcionalidades.
+![Ejemplo del desarrollo centrado en el equipo de autorización habiendo realizado dos nuevas funcionalidades.](https://github.com/decide-dialga/decide/blob/master/resources/one%20branch%20sample.png)
 
 En caso de que se necesite cambiar código de otros equipos no mencionados en este documento se realizarán siguiendo los mismos patrones.
 
