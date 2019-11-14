@@ -58,7 +58,6 @@ En caso de que se necesite cambiar código de otros equipos no mencionados en es
 ---
 
 > 1. Esta plantilla contiene elementos adaptados de la guía [*Karma - Git Commit Msg*](http://karma-runner.github.io/0.10/dev/git-commit-msg.html)
-> 2. Esta plantilla es una adaptación de la realizada por *Decide-Dialga*
 
 ## Gestión de la construcción e integración continua
 
