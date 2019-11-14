@@ -1,5 +1,3 @@
-# [Dialga] Documentación común del proyecto
-
 Dialga es la organización que se va a encargar de evolucionar el software de decide. Ésta organización estará compuesta por cuatro equipos:
 
 - Autorización
