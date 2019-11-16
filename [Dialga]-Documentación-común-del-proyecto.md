@@ -18,7 +18,7 @@ El repositorio se va a dividir en ramas, de forma que quedaría:
 - **master**: Nadie podrá realizar commits directamente en esta rama. Únicamente se permitirán *Pull Requests* desde la rama develop una vez que se estabilicen todos los cambios.
 - **develop**: Rama para concentrar todos los cambios de los distintos equipos. Una vez se estabilicen pasaran a la rama master para posteriormente realizar una nueva versión.
 - **auth**: Rama específica para el equipo de autorización. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
-- **booth**: Rama específica para el equipo de votación. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
+- **voting**: Rama específica para el equipo de votación. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
 - **postproc**: Rama específica para el equipo de post procesado. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
 - **vis**: Rama específica para el equipo de visualización. A partir de esta rama se realizarán los cambios pertenecientes al equipo creando ramas por cada nueva funcionalidad o cambio.
 
@@ -45,7 +45,7 @@ En caso de que se necesite cambiar código de otros equipos no mencionados en es
   - **test:** Nuevos tests, refactorizar los existentes. Sin cambios en el código de producción.
 - **Equipo:** Los valores permitidos serán:
   - **auth:** Para el equipo de autorización.
-  - **booth:** Para el equipo de votación.
+  - **voting:** Para el equipo de votación.
   - **postproc:** Para el equipo de post procesado.
   - **vis:** Para el equipo de visualización.
   - **all:**  Cuando se realice un pull request desde la rama develop a la rama master.
