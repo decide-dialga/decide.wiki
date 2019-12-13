@@ -9,6 +9,51 @@ Cada equipo tendrá un representante para realizar las tareas comunes que se des
 
 ## Gestión de incidencias
 
+Para gestionar las incidencias se utilizará el mecanismo de issues de GitHub. A continuación se describe en un diagrama el procedimiento estándar para tratar dichas incidencias:
+
+![Issues management diagram](https://github.com/decide-dialga/decide/blob/voting/resources/issues_management.png)
+
+### Abrir nueva incidencia
+
+Al abrir una nueva incidencia puede seguirse la siguiente plantilla para asegurar una buena calidad de la información proporcionada:
+
+```
+Breve descripción de la incidencia que se quiere notificar.
+
+Pasos para reproducir el comportamiento anómalo del sistema:
+ 1. Ir a la vista de '...'
+ 2. Hacer click en '...'
+ 3. En el campo '...' introducir el valor '...'
+
+Descripción del comportamiento esperado
+
+Descripción del comportamiento real del sistema
+
+Información adicional que podría ser útil, por ejemplo:
+ - Sistema operativo
+ - Navegador
+ - Versión del navegador
+ - Capturas de pantalla
+ - Entorno en el que se ha detectado la incidencia (en local, en Heroku, etc.)
+```
+Una vez escrito el texto, es necesario marcarla con la etiqueta correspondiente para indicar a qué modulo afecta. Existe una etiqueta por módulo (voting, booth, auth, etc.) y una etiqueta extra llamada **other**, pensada para abrir incidencias que no afectan directamente a ningún módulo (incidencias de documentación, errores de despliegue, etc.).
+
+### Asignación de las incidencias
+
+Para agilizar el proceso, las asignaciones se hará de manera autónoma. Los desarrolladores podrán buscar las incidencias que afectan al módulo al que están encargado gracias a las etiquetas y podrán ver si corresponde a alguna de las funcionalidades que él ha desarrollado.
+
+Para mejorar la búsqueda, las etiquetas correspondiente a los módulos huérfanos tienen el color gris, para que los encargados de mantener dichos módulos puedan buscar las incidencias más fácilmente. Asímismo, la etiqueta **other** tiene un color distinto a todas las demás etiquetas, ya que todos los integrantes de decide-dialga deben estar atentos a este tipo de incidencias.
+
+### Estados de las incidencias
+
+Tal y como se puede intuir en el diagrama anterior, las incidencias pueden tener cuatro estados diferentes:
+- **Accepted:** Se ha confirmado la incidencia y se va a proceder a solucionarla.
+- **Rejected:** La incidencia notificada por el usuario no es una incidencia real. Un ejemplo de esto podría ser un mal uso del sistema por parte del usuario.
+- **Needs information:** No se puede reproducir la incidencia y es necesario información adicional como por ejemplo el sistema operativo, la versión del navegador, etc.
+- **Wontfix:** Se ha confirmado la incidencia pero el impacto es muy bajo o se sale del alcance del proyecto, de forma que no se trabajará sobre ella.
+
+Existe una etiqueta por cada uno de estos estados, de forma que el desarrollador que tenga asignada la incidencia es el responsable de mantener el estado correcto en cada momento.
+
 ## Gestión del código fuente
 
 El repositorio se va a dividir en ramas, de forma que quedaría:
