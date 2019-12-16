@@ -69,6 +69,8 @@ El repositorio se va a dividir en ramas, de forma que quedaría:
 
 ![Ejemplo del desarrollo centrado en el equipo de autorización habiendo realizado dos nuevas funcionalidades.](https://github.com/decide-dialga/decide/blob/master/resources/one%20branch%20sample.png)
 
+La persona encargada de realizar la característica pertinente tendrá que hacer una solicitud mediante pull-request a su coordinador del subsistema. Una vez esta persona, o aquellas encargada de comprobar los pull-request, hayan verificado dicha petición, el coordinador realizará el merge a la rama correspondiente a su subsistema. Para ramas generales como develop y master, habrá consenso entre los distintos coordinadores para ver quien realiza dichas mezclas.
+
 En caso de que se necesite cambiar código de otros equipos no mencionados en este documento se realizarán siguiendo los mismos patrones.
 
 ##  Plantilla para los commits, pull requests
