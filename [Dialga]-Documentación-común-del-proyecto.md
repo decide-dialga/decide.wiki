@@ -14,7 +14,7 @@ Cada equipo tendrá un representante para realizar las tareas comunes que se des
 ***
 # Conceptos generales
 
-Para gestionar las incidencias se utilizarán los mecanismos de _issues_ y _projects_ que ofrece GitHub, de forma que ambas herramientas estén integradas para simplificar el proceso.
+Para gestionar las incidencias se utilizarán los mecanismos de _issues_ y _projects_ que ofrece GitHub, de forma que ambas herramientas estén integradas para simplificar el proceso. Tanto las incidencias internas como externas se gestionarán de la misma manera por lo que se usará un etiquetado especial para poder encontrar facilmente aquellas issues que afectan a un módulo determinado.
 
 A continuación se presentan algunos conceptos generales antes de pasar detallar el procedimiento general.
 
