@@ -98,6 +98,7 @@ Para ello será necesario crearla en el apartado de _issues_ del repositorio:
 * Debe añadirse al menos una etiqueta de alcance.
 * Debe añadirse la etiqueta de prioridad que se considere oportuna.
 * Debe añadirse la incidencia al proyecto en cuestión.
+* Debe indicarse el milestone al que pertenece la incidencia (M2, M3 o M4).
 
 ![Assign project to the issue](https://github.com/decide-dialga/decide/blob/voting/resources/assign_project_issues.png)
 
