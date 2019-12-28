@@ -1,18 +1,17 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
-
-# Nombre del proyecto, por ejemplo: Decide-Ganimedes-Visualización
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1 o 2 según sea mañana o tarde)
-* [ID de opera](http://opera.eii.us.es/egc/public/trabajo/ver/id/XXXX): el número asignado al proyecto (el de la URL)
+# Decide-Dialga-Visualización
+* Grupo 2
+* ID de opera: [159](http://opera.eii.us.es/egc/public/trabajo/ver/id/159)
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+
+## Miembros del equipo
+* [del Águila Sánchez, Mikhael](https://github.com/nombredeusuariodegithub)
+* [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub)
+* [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub)
+* [Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub)
+* [Ortiz Aguilar, Sergio](https://github.com/serortagu)
+* [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
