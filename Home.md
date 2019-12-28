@@ -2,12 +2,12 @@
 
 **Decide-Dialga** es la organización que se va a encargar de evolucionar el software de decide. Ésta organización estará compuesta por cuatro equipos:
 
-- Autorización - Representante: [Apellidos, Nombre](https://github.com/user)
-- Votación - Representante: [Apellidos, Nombre](https://github.com/user)
-- Post-procesado - Representante: [Apellidos, Nombre](https://github.com/user)
-- Visualización - Representante: [Ortiz Aguilar, Sergio](https://github.com/serortagu)
+- Autorización - Coordinador: [Apellidos, Nombre](https://github.com/user)
+- Votación - Coordinador: [Apellidos, Nombre](https://github.com/user)
+- Post-procesado - Coordinador: [Apellidos, Nombre](https://github.com/user)
+- Visualización - Coordinador: [Ortiz Aguilar, Sergio](https://github.com/serortagu)
 
-Cada equipo tiene un representante para realizar las tareas comunes que se describen en este documento. Con el fin de garantizar una mejor colaboración  entre los distintos equipos de trabajo de la organización Dialga, se ha decidido que se seguirá las siguientes indicaciones.
+Cada equipo tiene un coordinador para realizar las tareas comunes que se describen en este documento. Con el fin de garantizar una mejor colaboración  entre los distintos equipos de trabajo de la organización Dialga, se ha decidido que se seguirá las siguientes indicaciones.
 
 ### Documentación común
 
