@@ -1,1 +1,0 @@
-Documento de proyecto del grupo Decide-Dialga-Visualización.
