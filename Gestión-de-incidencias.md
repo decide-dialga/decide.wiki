@@ -103,6 +103,8 @@ Una vez elegida la tarea, el desarrollador debe:
 * Mover la tarea a la columna _In Progress_ dentro del tablero Kanban de la herramienta _projects_.
 * Realizar un primer análisis de la incidencia y determinar su estado, añadiendole la etiqueta correspondiente.
 
+Es posible que un desarrollador desee asignarse una tarea pero todavía no va a analizarla a fondo ni empezar a trabajar sobre ella. En tal caso, una vez autoasignada la incidencia, se debe de dejar en la columna _To do_. Solo en el momento en el que desarrollador esté dispuesto a trabajar en ella, se debe actualizar el estado y moverla a la columna _In Progress_.
+
 ## 3. Trabajar sobre la incidencia
 
 La persona que creó la incidencia debe estar pendiente del estado de la misma, por si es necesario aclarar algo o aportar información extra. También es posible que la prioridad o el alcance pueda variar a lo largo del tiempo.
