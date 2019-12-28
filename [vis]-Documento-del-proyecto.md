@@ -49,9 +49,9 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub): 10
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/decide-dialga/decide) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Repositorio de código](https://github.com/decide-dialga/decide) 
+* [Sistema desplegado](https://loquesea.com.es) 
+* [Diario del equipo Dialga-Visualización](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Diario-del-Equipo) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 
