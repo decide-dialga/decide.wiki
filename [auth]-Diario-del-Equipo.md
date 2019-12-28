@@ -6,12 +6,11 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [Toro Ferreira, Francisco Javier]: 10
-* [Ramirez Villalba, Francisco josé]: 10
-* [Guerrero Suarez, Francisco Ramón]: 10
-* [Guerrero Ramírez, Alberto]: 10
-* [Rosado Bornes, Victor]: 10
-* [Flores Cabra, Raimundo]: 10
+* Toro Ferreira, Francisco Javier : 10
+* Ramirez Villalba, Francisco José : 10
+* Guerrero Suarez, Francisco Ramón : 10
+* Rosado Bornes, Victor : 10
+* Flores Cabra, Raimundo : 10
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
