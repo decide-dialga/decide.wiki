@@ -1,3 +1,6 @@
+***
+/// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
+***
 # Acta de reunión: 29/12/2019
 
 Basándonos en el Issue abierto por nuestro compañero antnolang, hemos llevado a cabo una reunión con el fin llegar a un acuerdo respecto a los distintos puntos listados en el Issue.
@@ -58,3 +61,17 @@ Las reuniones entre subsistemas deberán quedar reflejadas en el documento actua
 * ## Decisión sobre post-procesado.
 
 Se ha contactado con ellos de todas las formas posibles y no han mostrado interés por su parte. Se les dará una fecha límite para ponerse en contacto y volver a trabajar en equipo. Dicha fecha será el domingo 29 de diciembre de 2019.
+
+***
+/// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
+***
+## ACTA 2019-12-31
+* Duración: 2 horas y 30 minutos.
+* Asistentes: Ortiz Aguilar, Sergio; Nolé Anguita, Antonio.
+* Acuerdos tomados:
+  * **Acuerdo 2019-12-31.A1:** Sacar release M2
+  * **Acuerdo 2019-12-31.A2:** Repartir issues de indicadores de calidad (Codacy y Flake8) [Documento con reparto](shorturl.at/KNORW)
+  * **Acuerdo 2019-12-31.A3:** Organizar distintas M3:
+    - Release1 (3-5 de enero): Vis. 
+    - Release2 (10-12 de enero): Voting. 
+    - Release3 _Provisional_  (13-15 de enero): Auth.
