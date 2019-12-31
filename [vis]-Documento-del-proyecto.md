@@ -44,7 +44,7 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * [del Águila Sánchez, Mikhael](https://github.com/nombredeusuariodegithub): 10
 * [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub): 10
 * [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub): 10
-* [Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub): 10
+* [Guerrero Ramírez, Alberto](https://github.com/albfree): 10
 * [Ortiz Aguilar, Sergio](https://github.com/serortagu): 10
 * [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub): 10
 
