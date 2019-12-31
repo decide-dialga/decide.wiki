@@ -103,8 +103,40 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
-## 6.- Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+## 6.- Entorno de desarrollo
+
+Los seis miembros del equipo Decide-Dialga-Visualización tenemos la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
+
+La configuración del entorno de desarrollo que se utiliza para todos los integrantes es Windows 10 como sistema operativo host, Oracle VitualBox en su versión 6.0 como software de virtualización ejecutándose en Windows 10 y Ubuntu Server en su versión 18.04.03 LTS ejecutándose en VirtualVox.
+
+Para tener un acceso más controlado a la consola, se utiliza el cliente SSH Putty en su versión 0.73 para conectar Windows 10 con Ubuntu Server. De esta forma, se puede hacer scroll en la consola para ver el historial de comandos y respuestas del sistema operativo. El proyecto Decide se ejecuta en Ubuntu Server haciendo uso de la virtualización de Python para probar los cambios en tiempo real, a medida que se va añadiendo código.
+
+En cuanto a la forma de editar el código fuente y visualizar los cambios realizados en Decide, se ha decidido crear una carpeta compartida entre el sistema operativo host y Ubuntu Server. Esto permite clonar el repositorio de Decide dentro de dicha carpeta y poder editarla desde el sistema operativo host haciendo uso del editor de código o IDE que cada miembro del equipo desarrollo prefiera, al no depender de Ubuntu para ello. 5 miembros del equipo usan Visual Studio Code para la edición de código y el restante utiliza WebStorm. Para visualizar los cambios que se van haciendo sobre el código se puede utilizar cualquier navegador web en el sistema host, accediendo a una ruta que se explicará con más detalles a continuación.
+
+Para la gestión del repositorio mediante el sistema de control de versiones Git se utilizan herramientas gráficas de control y seguimiento como GitKraken y Sourcetree.
+A continuación, se procede a enumerar los pasos a seguir para tener el entorno de desarrollo completamente funcional:
+
+1.	Tener un ordenador con Windows 10
+2.	Instalar VirtualBox versión 6.0
+3.	Importar la imagen de Ubuntu Server versión 18.04.03 LTS en VirtualBox
+4.	Arrancar Ubuntu Server desde VirtualBox, configurar usuario y contraseña e instalar Python
+5.	Configurar un mapeo de puertos desde VirtualBox para la imagen de Ubuntu, de forma que se pueda conectar posteriormente mediante un cliente de SSH a Windows 10
+6.	Instalar el cliente SSH Putty y conectarse mediante un puerto configurado en el paso anterior (es un paso opcional puesto que se puede usar la consola del Ubuntu Server que está siendo virtualizado pero se recomienda para agilizar el desarrollo)
+7.	Configurar la carpeta compartida (en cualquier lugar del ordenador aunque se recomienda una ruta específica para que todos los miembros del equipo tengan la misma configuración)
+8.	Colocar el entorno virtual de Python en la ruta elegida en el paso anterior
+9.	Clonar el repositorio de Decide-Dialga en la carpeta compartida creada en el paso 7 (https://github.com/decide-dialga/decide.git)
+10.	Instalar el editor que se vaya a utilizar para la edición de código (Visual Studio Code, WebStorm…) y abrir la carpeta clonada en el paso anterior
+11.	Gestionar el repositorio Git del proyecto Decide, ya sea por consola con Git Bash o con herramientas gráficas como Sourcetree o GitKraken
+12.	Hacer checkout hacia la rama vis (módulo de visualización) y trabajar en dicha rama
+
+Por último, una vez se tenga todo configurado hay que tener en cuenta que antes de poder probar los cambios realizados en local hay que realizar los siguientes pasos para tener Decide ejecutándose:
+
+1.	Arrancar Ubuntu Server
+2.	Después de hacer login ejecutar el comando sudo su para poder acceder a la carpeta compartida
+3.	Ejecutar dos veces seguidas el comando cd ..
+4.	Ejecutar el comando cd media
+
+En media se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta bin ejecutar el comando source ./activate. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando python ./manage.py runserver 0.0.0.0:PUERTO en la carpeta decide del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8080 o el 8000). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
 
 ## 7.- Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
