@@ -9,7 +9,7 @@
 * [del Águila Sánchez, Mikhael](https://github.com/nombredeusuariodegithub)
 * [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub)
 * [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub)
-* [Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub)
+* [Guerrero Ramírez, Alberto](https://github.com/albfree)
 * [Ortiz Aguilar, Sergio](https://github.com/serortagu)
 * [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub)
 
