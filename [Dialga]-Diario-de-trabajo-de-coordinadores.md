@@ -75,3 +75,4 @@ Se ha contactado con ellos de todas las formas posibles y no han mostrado inter√
     - Release1 (3-5 de enero): Vis. 
     - Release2 (10-12 de enero): Voting. 
     - Release3 _Provisional_  (13-15 de enero): Auth.
+* Empezar a realizar test comunes la semana del 6-12 de enero.
