@@ -95,10 +95,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Dialga, La integración entre los equipos es mediante un repositorio común.
 
 Dentro del repositorio se encuentran:
-* [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth): 
+* [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth)
 * [decide-dialga-postproc](https://github.com/orgs/decide-dialga/teams/decide-dialga-postproc):  Recibimos los datos de este equipo. 
-* [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer): 
-* [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting): 
+* [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer)
+* [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting)
 
 ## 4.- Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
