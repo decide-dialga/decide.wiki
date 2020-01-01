@@ -96,7 +96,7 @@ Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Di
 
 Dentro del repositorio se encuentran:
 * [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth)
-* [decide-dialga-postproc](https://github.com/orgs/decide-dialga/teams/decide-dialga-postproc):  Recibimos los datos de este equipo. 
+* [decide-dialga-postproc](https://github.com/orgs/decide-dialga/teams/decide-dialga-postproc) :  Recibimos los datos de este equipo. 
 * [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer)
 * [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting)
 
