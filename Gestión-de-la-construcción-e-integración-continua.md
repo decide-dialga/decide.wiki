@@ -13,20 +13,12 @@ Una vez el sistema que se encuentra en la rama _develop_ sin errores, funcional 
 
 ## Versionado **(ACTUALIZAR)**
 Para el versionado se va seguir la siguiente nomenclatura:
-`vX.Y.Z-Mm Ej. v1.4.5-M3`
 
-- X (denominado gran cambio): Cambios que afectan a los demás subsistemas.
-- Y (denominado cambio mediano): Cambios que afectan al propio subsistema o añadir nuevos incrementos funcionales.
-- Z (denominado bug fix): Una corrección de código en una función del subsistema.
-- m: denota el milestone asociado, este indicador no es secuencial, puede cambiar en cualquier momento según la entrega en el Milestone.
+` MX-build.Z-YYYY Ej. M2-build.84-2019`
 
-Además, 10 bug fix (“Z”) equivale a un 1 cambio mediano (“Y”) y 5 cambios medianos equivalen a un gran cambio (“X”).
-Por lo que el número de "Z" será modulo 10, "Y" es módulo 5 y "X" no tiene módulo, es decir, el valor máximo de “Z” es 9, “Y” es 4 y “X” no tiene valor máximo.  
-
-A continuación se describen algunos ejemplos sin tener en cuenta el milestone asociado:
-- Si el proyecto se encuentra en la versión `v1.4.9` y se añade un bugfix pasaría a la versión `v2.0.0` 
-- Si el proyecto se encuentra la versión `v1.2.9` y se añade un bugfix pasaría a la versión `v1.3.0`
-- Si el proyecto se encuentra la versión `v1.3.4` y se añade un nuevo incremento funcional y un bugfix pasaría a la versión `v1.4.5`
+- X : Denominado el número del milestone.
+- Z : El número del build de travis.
+- YYYY : Denota el año actual.
 
 ## Proceso de integración utilizado **(COMPLETAR)**
 
