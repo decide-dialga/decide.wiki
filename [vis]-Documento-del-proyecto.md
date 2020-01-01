@@ -41,7 +41,7 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [del Águila Sánchez, Mikhael](https://github.com/nombredeusuariodegithub): 10
+* [del Águila Sánchez, Mikhael](https://github.com/mikhadelaguila): 10
 * [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub): 10
 * [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub): 10
 * [Guerrero Ramírez, Alberto](https://github.com/albfree): 10
