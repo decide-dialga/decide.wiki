@@ -133,11 +133,11 @@ A continuación, se procede a enumerar los pasos a seguir para tener el entorno 
 Por último, una vez se tenga todo configurado hay que tener en cuenta que antes de poder probar los cambios realizados en local hay que realizar los siguientes pasos para tener Decide ejecutándose:
 
 1.	Arrancar Ubuntu Server
-2.	Después de hacer login ejecutar el comando sudo su para poder acceder a la carpeta compartida
-3.	Ejecutar dos veces seguidas el comando cd ..
-4.	Ejecutar el comando cd media
+2.	Después de hacer login ejecutar el comando `sudo su` para poder acceder a la carpeta compartida
+3.	Ejecutar dos veces seguidas el comando `cd ..`
+4.	Ejecutar el comando `cd media`
 
-En media se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta bin ejecutar el comando source ./activate. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando python ./manage.py runserver 0.0.0.0:PUERTO en la carpeta decide del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8080 o el 8000). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
+En media se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta bin ejecutar el comando `source ./activate`. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando `python ./manage.py runserver 0.0.0.0:PUERTO` en la carpeta decide del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8000 o el 8080). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
 
 ## 7.- Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
