@@ -41,12 +41,12 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [del Águila Sánchez, Mikhael](https://github.com/mikhadelaguila): 10
-* [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub): 10
-* [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub): 10
+* [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila): 10
+* [Garrido Domínguez, Sergio](https://github.com/iSergio97): 10
+* [González Valiñas, Pedro Agustín](https://github.com/pedroswe): 10
 * [Guerrero Ramírez, Alberto](https://github.com/albfree): 10
 * [Ortiz Aguilar, Sergio](https://github.com/serortagu): 10
-* [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub): 10
+* [Ruiz Briones, Carlos](https://github.com/carlosrb96): 10
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
