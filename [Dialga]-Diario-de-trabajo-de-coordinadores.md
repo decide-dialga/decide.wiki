@@ -70,7 +70,7 @@ Se ha contactado con ellos de todas las formas posibles y no han mostrado inter√
 * Asistentes: Ortiz Aguilar, Sergio; Nol√© Anguita, Antonio.
 * Acuerdos tomados:
   * **Acuerdo 2019-12-31.A1:** Sacar release M2
-  * **Acuerdo 2019-12-31.A2:** Repartir issues de indicadores de calidad (Codacy y Flake8) [Documento con reparto](shorturl.at/KNORW)
+  * **Acuerdo 2019-12-31.A2:** Repartir issues de indicadores de calidad (Codacy y Flake8) [Documento con reparto](https://shorturl.at/KNORW)
   * **Acuerdo 2019-12-31.A3:** Organizar distintas M3:
     - Release1 (3-5 de enero): Vis. 
     - Release2 (10-12 de enero): Voting. 
