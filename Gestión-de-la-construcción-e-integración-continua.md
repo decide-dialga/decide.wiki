@@ -14,11 +14,11 @@ Una vez el sistema que se encuentra en la rama _develop_ sin errores, funcional 
 ## Versionado **(ACTUALIZAR)**
 Para el versionado se va seguir la siguiente nomenclatura:
 
-` MX-build.Z-YYYY Ej. M2-build.84-2019`
+`MX-build.Z-YYYY` _Ej. M2-build.84-2019_
 
 - X : Denominado el número del milestone.
-- Z : El número del build de travis.
-- YYYY : Denota el año actual.
+- Z : El número del build en Travis.
+- YYYY : Denota el año cuando se realiza la build.
 
 ## Proceso de integración utilizado **(COMPLETAR)**
 
@@ -33,9 +33,8 @@ Para el versionado se va seguir la siguiente nomenclatura:
 ## Indicadores de calidad de los builds que ha utilizado para guiar su proceso
 1. **Variables no utilizadas:** Las variables no utilizadas deben ser eliminada del código fuente.
 2. **Imports no utilizadas:** Las importaciones no utilizadas deben ser eliminadas del código fuente.
-3. **Métodos no utilizados: Los métodos que no son utilizados o no serán utilizados deben ser eliminados del código de fuente.**
+3. **Métodos no utilizados:** Los métodos que no son utilizados o no serán utilizados deben ser eliminados del código de fuente.
 4. **Líneas demasiado largas (<80):** Las líneas con una longitud mayor a 79 caracteres deben ser acortadas para estar dentro de este intervalo.
 5. **hardcoded-default password:** Las contraseñas por defecto escritas en el código de fuente deben ser eliminadas.
 6. **Añadir espacio al block-comment (#_):** Añadir un espacio en blanco entre la almohadilla # y la primera letra del comentario.
 7. **Hacer pruebas de nuevas funcionalidades:** Los nuevos incrementos funcionales deben tener al menos una prueba creada para obtener una buena cobertura de tests.
-
