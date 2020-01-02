@@ -6,12 +6,12 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [del Águila Sánchez, Mikhael](https://github.com/nombredeusuariodegithub)
-* [Garrido Domínguez, Sergio](https://github.com/nombredeusuariodegithub)
-* [González Valiñas, Pedro Agustín](https://github.com/nombredeusuariodegithub)
+* [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila)
+* [Garrido Domínguez, Sergio](https://github.com/iSergio97)
+* [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
 * [Guerrero Ramírez, Alberto](https://github.com/albfree)
 * [Ortiz Aguilar, Sergio](https://github.com/serortagu)
-* [Ruiz Briones, Carlos](https://github.com/nombredeusuariodegithub)
+* [Ruiz Briones, Carlos](https://github.com/carlosrb96)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
