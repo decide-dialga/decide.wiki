@@ -1,4 +1,4 @@
-# Decide-Dialga-PostProcesado
+# Decide-Dialga-Postprocesado
 * Grupo 17
 * ID de opera: [157](http://opera.eii.us.es/egc/public/trabajo/ver/id/157)
 * Curso escolar: 2019/2020
