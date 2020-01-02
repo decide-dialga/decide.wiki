@@ -1,6 +1,6 @@
 # **Decide-Dialga-Postprocesado**
 
-* Grupo 2
+* Grupo 17
 * Id de Opera: [157](http://opera.eii.us.es/egc/public/trabajo/ver/id/157)
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
