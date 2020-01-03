@@ -65,6 +65,14 @@ Se ha contactado con ellos de todas las formas posibles y no han mostrado inter�
 ***
 /// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
 ***
+# Resumen de total de reuniones comunes empleadas en Decide-Dialga
+* Total de reuniones: 5
+* Total de reuniones presenciales: 4
+* Total de reuniones virtuales: 1
+* Total de tiempo empleado en reuniones presenciales: 1.7 horas
+* Total de tiempo empleado en reuniones virtuales: 2.5 horas
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-10-23
 * Asistentes: Los miembros de los equipos de Decide-Dialga que asistieron a la clase de teoría del día 23/10/2019, en el que se incluyen los cuatro coordiandores.
 * Acuerdos tomados:
