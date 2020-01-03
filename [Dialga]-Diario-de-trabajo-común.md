@@ -65,6 +65,30 @@ Se ha contactado con ellos de todas las formas posibles y no han mostrado inter�
 ***
 /// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
 ***
+## ACTA 2019-10-23
+* Asistentes: Los miembros de los equipos de Decide-Dialga que asistieron a la clase de teoría del día 23/10/2019, en el que se incluyen los cuatro coordiandores.
+* Acuerdos tomados:
+  * **Acuerdo 2019-10-23.A1:** Elección del tipo de votación en el que nos centraremos: Votaciones para el senado.
+  * **Acuerdo 2019-10-23.A2:** Confirmar la intención de integración de todos los equipos de Decide-Dialga.
+
+## ACTA 2019-10-30
+* Asistentes: Los miembros de los equipos de Decide-Dialga que asistieron a la clase de teoría del día 30/10/2019, en el que se incluyen los cuatro coordiandores.
+* Acuerdos tomados:
+  * **Acuerdo 2019-10-30.A1:** Métricas de estilo seleccionadas para mantener en el proyecto.
+  * **Acuerdo 2019-10-30.A2:** Se pretende configurar Codacy y Flake8 para que en el caso de que alguna de las métricas seleccionadas tenga lugar, el build de Travis sea cancelado.
+
+## ACTA 2019-11-13
+* Asistentes: Los miembros de los equipos de Decide-Dialga que asistieron a la clase de teoría del día 13/11/2019, en el que se incluyen los cuatro coordiandores.
+* Acuerdos tomados:
+  * **Acuerdo 2019-11-13.A1:** Se decide definitivamente que se mantendrá un único repositorio que contiene una rama por cada equipo (_voting_, _auth_, _postproc_ y _vis_) y las ramas _develop_ y _master_.
+  * **Acuerdo 2019-11-13.A2:** Se decide definitivamente que se creará una rama _feature_ por cada funcionalidad implementada y debe integrarse en las ramas correspondientes (_feature_ &#8594; _rama-subsistema_ &#8594; _develop_ &#8594; _master_) a través de pull-requests que deben ser revisados por integrantes de todos los equipos de Decide-Dialga.
+
+## ACTA 2019-11-20
+* Asistentes: Los miembros de los equipos de Decide-Dialga que asistieron a la clase de teoría del día 20/11/2019, en el que se incluyen los cuatro coordiandores.
+* Acuerdos tomados:
+  * **Acuerdo 2019-11-20.A1:** Cada equipo será responsable de sus propios tests funcionales y de modelos.
+  * **Acuerdo 2019-11-20.A2:** Las pruebas de carga y de vistas serán consensuadas cuando el proyecto esté en un estado más avanzado. Cuando llegue dicho momento, se acuerda realizar una reunión en la que se deciden cuáles son los tests que se harán y como se repartirán entre los distintos equipos de Decide-Dialga.
+
 ## ACTA 2019-12-31
 * Duración: 2 horas y 30 minutos.
 * Asistentes: Ortiz Aguilar, Sergio; Nolé Anguita, Antonio.
