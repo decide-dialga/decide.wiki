@@ -21,15 +21,18 @@ Para el versionado se va seguir la siguiente nomenclatura:
 - YYYY : Denota el año cuando se realiza la build.
 
 ## Proceso de integración utilizado **(MEJORAR)**
-a. Hablar de Organización en ramas (dos o tres lineas)
-b. Merge entre ramas mediante pull-requests (dos lineas)
-c. Build en travis en cada commit/pull-request (dos lineas), hacer referencia al apartado de (herramientas utilizadas)
-d. Integracion de feat/fix en rama de subsistemas durante la semana (dos lineas)
+**a. Hablar de Organización en ramas (dos o tres lineas)**
+
+**b. Merge entre ramas mediante pull-requests (dos lineas)**
+
+**c. Build en travis en cada commit/pull-request (dos lineas), hacer referencia al apartado de (herramientas utilizadas)**
+
+**d. Integracion de feat/fix en rama de subsistemas durante la semana (dos lineas)**
 
 
-e. Integración semanal:  (Aquí está el groso, basicamente está todo escrito, solo tienes que ponerlo bien estructurado)
+**e. Integración semanal:  (Aquí está el groso, basicamente está todo escrito, solo tienes que ponerlo bien estructurado)**
 
-e.1. Pull-request de subsistema a develop:
+**e.1. Pull-request de subsistema a develop:**
 Los coordinadores crearán los pull-request a develop y asignarán a estos dos revisores del equipo del subsistema en cuestión.
 
 En el pull-request del subsistema a develop se debe indicar que es lo que debe hacer el revisor (de manera escueta) para probar la funcionalidad implementada
@@ -38,15 +41,15 @@ El viernes de cada semana, cada subsistema debe tener el pull-request de su rama
 
 Si el domingo existiensen nuevas issues se comunicarían con alta prioridad al susbistema para arreglarla antes de las 16:00. (Si hubiese algún tipo de problema no contemplado aquí, se prodecería a gestionar el problema de manera manual)
 
-e.2. Pull-request de develop a master:
-El pull-request será creado por uno de los coordinadores y tendrá como revisor a otro de los coordinadores de los distintos subsistemas.
+**e.2. Pull-request de develop a master:**
+   El pull-request será creado por uno de los coordinadores y tendrá como revisor a otro de los coordinadores de los 
+   distintos subsistemas. El domingo por la tarde, se procederá a hacer el merge de la rama develop a master mediante un 
+    pull-request de uno de los coordinadores y deberá ser aceptado por otro coordinador.
 
-El domingo por la tarde, se procederá a hacer el merge de la rama develop a master mediante un pull-request de uno de los coordinadores y deberá ser aceptado por otro coordinador.
-
-e.3. Borrar ramas
+**e.3. Borrar ramas**
 Las ramas se eliminarán semanalmente cuando se haga el merge hacia develop (los encargados de eliminarlas serán los coordinadores) y todo esté correcto. En caso de que haya que arreglar o añadir alguna mejora, crear la issue con el mismo nombre de feature que la anterior pero en vez de indicar feature, indicar fix.
 
-e.4. Actualizar ramas de los subistemas
+**e.4. Actualizar ramas de los subistemas**
 Una vez que se integra todo en develop y se solucionan los conflictos, se hace un merge a master. Una vez tengamos una versión funcional en master, debe hacerse otro merge a las ramas de equipo para tener los últimos cambios añadidos antes de seguir trabajando.
 
 El merge de la rama master hacia la rama de cada subsistema se hace el domingo entre las 21:00 y las 00:00, los encargados son los coordinadores de cada subsistema.
