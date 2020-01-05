@@ -11,7 +11,7 @@ Algunos módulos disponen de un requirements.txt propio para el despliegue y tes
 ## Empaquetado
 Una vez el sistema que se encuentra en la rama _develop_ sin errores, funcional y con los indicadores de calidad con la calificación adecuada, se hará un petición _pull-request_ a la rama _master_. Una vez que esta petición se mezcla a la rama _master_, de manera automática, Travis realizará el empaquetado del sistema con el versionado adecuado.
 
-## Versionado **(ACTUALIZAR)**
+## Versionado
 Para el versionado se va seguir la siguiente nomenclatura:
 
 `MX-build.Z-YYYY` _Ej. M2-build.84-2019_
@@ -20,7 +20,18 @@ Para el versionado se va seguir la siguiente nomenclatura:
 - Z : El número del build en Travis.
 - YYYY : Denota el año cuando se realiza la build.
 
-## Proceso de integración utilizado **(COMPLETAR)**
+## Proceso de integración utilizado **(MEJORAR)**
+El equipo de decide-dialga (equipo a partir de este momento) ha decidido emplear la técnica de integración continua “Big Bang”, dicha técnica consiste en la creación de una rama nueva por cada feature o fix que no tenga relación con ninguna otra rama ya creada.
+
+Esta técnica es muy práctica pues, la creación de ramas es algo muy sencillo de hacer y, si se siguen ciertas técnicas (como el nombrado de las ramas o tener un patrón de commits y pull request) el número de problemas disminuyen de forma significativa.
+
+El equipo ha definido una serie de ramas principales, como son la rama `master`, `develop`, y una rama por cada subsistema activo en el proyecto (vis, voting, auth y postproc). Posteriormente, en estas ramas se crean otras ramas implementar nuevas funcionalidades o reparar errores.
+
+En dicha rama, se irán realizando los cambios y, una vez terminado, se realizará un pull request desde la rama vis hija a la rama vis padre. En dicho pull request, estará asignado como reviewers dos personas del módulo y, si no hay problemas y se han pasado los tests, dicha rama podrá ser mezclada a la rama padre.
+Una vez por semana, los Project Managers de cada subgrupo se reúnen para mergear cada rama padre (vis, auth, voting y postprocesado) en la rama release.
+
+Pese a hablar de las ventajas de dicha rama, también existe el gran problema de que, se crean muchas ramas y la unión de dichas ramas pueden provocar problemas de merges al haber conflictos entre archivos y que, dichos conflictos ocasionen errores de código.
+
 
 ## Herramientas utilizadas **(ACTUALIZAR)**
 **Travis**: Esta herramienta ejecutará las tareas (cuyo conjunto de tareas se llama build). Una vez se hayan ejecutado las tareas, el resultado verificará si las ha pasado o no. Si no ha pasado el build, el resultado será broken, en cambio, si pasa el build, recibiremos un passed. Si el grupo tiene configurado un servidor de despliegue, y el resultado es passed, Travis puede desplegar el proyecto en dicho servidor.
