@@ -79,19 +79,19 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Ortiz Aguilar, Sergio](https://github.com/serortagu) | HH | XX | YY | ZZ | II | Enmaquetación de la vista de visualización y modo responsive para móviles
-[Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Modo oscuro en la página de visualización
-[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 6 | 4 | 134 | 0 | #16(https://github.com/decide-dialga/decide/issues/16), #17(https://github.com/decide-dialga/decide/issues/17), #18(https://github.com/decide-dialga/decide/issues/18), #56(https://github.com/decide-dialga/decide/issues/56) | Visualización de los resultados de las votaciones
-[Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Exportado de los resultados de las votaciones
+[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 3| 240 | 6 | 8 | User-friendly interface
+[Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Dark mode
+[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 6 | 4 | 134 | 0 | #16(https://github.com/decide-dialga/decide/issues/16), #17(https://github.com/decide-dialga/decide/issues/17), #18(https://github.com/decide-dialga/decide/issues/18), #56(https://github.com/decide-dialga/decide/issues/56) | Voting representation in charts
+[Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
-[Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Compartir por las redes sociales los resultados (Twitter, Facebook, etc.)
+[Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
 * **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 60 Horas
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
-  * **LoC**: 240
+  * **LoC**: 240 ++  84 --
   * **Tests**:
     * Test 1 (Tipo): Descripción del test 
     * Test 2 (Tipo): Descripción del test 
