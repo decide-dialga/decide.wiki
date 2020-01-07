@@ -85,8 +85,38 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Exportado de los resultados de las votaciones
 [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Compartir por las redes sociales los resultados (Twitter, Facebook, etc.)
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
+* **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
+  * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
+  * **Horas**: 60 Horas
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
+  * **LoC**: 240
+  * **Tests**:
+    * Test 1 (Tipo): Descripción del test 
+    * Test 2 (Tipo): Descripción del test 
+    * Test 3 (Tipo): Descripción del test 
+    * Test 4 (Tipo): Descripción del test 
+    * Test 5 (Tipo): Descripción del test 
+    * Test 6 (Tipo): Descripción del test 
+  * **Issues**:
+    * Issue [#18](https://github.com/decide-dialga/decide/issues/18), Issue [#23](https://github.com/decide-dialga/decide/issues/23), Issue [#29](https://github.com/decide-dialga/decide/issues/29), Issue [#35](http), Issue [#40](https://github.com/decide-dialga/decide/issues/40), Issue [#53](https://github.com/decide-dialga/decide/issues/53), Issue [#55](https://github.com/decide-dialga/decide/issues/55), Issue [#68](https://github.com/decide-dialga/decide/issues/68)
+
+* **Miembro del equipo:** [Apellidos, Nombre](https://github.com/otro)
+  * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
+  * **Horas**: 60 Horas
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=tu_usuario)
+  * **LoC**: 240
+  * **Tests**:
+    * Test 1 (Tipo): Descripción del test 
+    * Test 2 (Tipo): Descripción del test 
+    * Test 3 (Tipo): Descripción del test 
+    * Test 4 (Tipo): Descripción del test 
+    * Test 5 (Tipo): Descripción del test 
+    * Test 6 (Tipo): Descripción del test 
+  * **Issues**:
+    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+  
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
   * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
