@@ -9,6 +9,9 @@
 
 Para garantizar la adecuada gestión de las dependencias del [proyecto Decide](https://github.com/decide-dialga/decide) y evitar problemas en el empaquetamiento del software que se entrega, se deben seguir las recomendaciones que se incluyen en los siguientes apartados.
 
+---
+---
+
 ## Gestión de dependencias ##
 
 La **gestión de las dependencias** y sus **versiones** es una de las problemáticas de la entrega del código fuente. 
@@ -29,11 +32,18 @@ Para hacer uso de librerías externas de `CSS` o `JS`, éstas se incluirán dent
 
 Tanto para agregar recursos al archivo `requirements.txt` como para incluir librerías a las carpetas `css` y `js`, se procederá acorde a lo descrito en la [`Gestión de incidencias`](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-incidencias), solicitándose la mejora correspondiente al [**coordinador de su módulo**](https://github.com/decide-dialga/decide/wiki) y éste al gestor de la rama `master`.
 
+---
+---
+
 ## Empaquetado
 
 El empaquetado del código fuente se automatizará con Travis y se configurarán las variables de entorno en la propia aplicación, mientras que las instrucciones de la automatización estarán en el fichero `travis.yml`, de uso común, permitiendo realizar **releases** a los coordinadores en la rama `master`.
 
 De esta manera, un miembro de [decide-dialga](https://github.com/decide-dialga) se encargará de configurar Travis, que en cada push ejecutará el archivo `travis.yml` y servirá para evaluar los pull-requests, previos al merge de ramas.
+
+
+---
+---
 
 ## Versionado
 
@@ -46,6 +56,9 @@ Para el versionado se va seguir la siguiente nomenclatura:
 - YYYY : Denota el año cuando se realiza la build.
 
 De esta manera, se consigue una denominación sucesiva y que evidencia el número de contribuciones al proyecto.
+
+---
+---
 
 ## Proceso de integración utilizado
 
@@ -113,6 +126,9 @@ Posteriormente, se actualizarán las ramas principales de los módulos con la ve
 
 El merge de la rama `develop` hacia la rama de cada subsistema se hace el domingo entre las 21:00 y las 00:00, los encargados son los [**coordinadores**](https://github.com/decide-dialga/decide/wiki) de cada subsistema.
 
+---
+---
+
 ## Herramientas utilizadas
 
 A continuación, se describen las herramientas utilizadas para la gestión de la integración.
@@ -127,7 +143,7 @@ La configuración del archivo `travis.yml` permite orquestar la instalación del
 
 En el caso de [decide-dialga](https://github.com/decide-dialga/decide) se ha realizado una configuración de travis para que realice un *build* cada vez que se realice un *push* al repositorio de github.
 
-![Configuración de los builds al realizar push](https://raw.githubusercontent.com/decide-dialga/decide/master/resources/travis-push-and-branch-config.JPG?raw=true)
+![Configuración de los builds al realizar push](https://github.com/decide-dialga/decide/blob/master/resources/travis-push-and-branch-config.JPG)
 
 En el caso de que el *push* sea sobre la rama `master`, se generará una release con un `tag` (según se ha indicado en la sección del [versionado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#versionado)) y se creará un `.zip` con el código fuente de la release (según se ha indicado en la sección [empaquetado](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua#empaquetado)).
 
@@ -135,7 +151,7 @@ Además, en el fichero `travis.yml` se configura un despliegue en heroku de la r
 
 Aquí se muestra una captura del archivo `travis.yml` donde se indican las variables de entorno registradas en la aplicación de travis (ver imagen).
 
-![Variables de entorno](https://github.com/decide-dialga/decide/blob/master/resources/travis-environment-variables.JPG?raw=true)
+![Variables de entorno](https://github.com/decide-dialga/decide/blob/master/resources/travis-environment-variables.JPG)
 
 ```
 ############################################################
@@ -161,12 +177,12 @@ Con [codacy](), el grupo se asegurará de que la calidad del código de cada *pu
 
 Aquí se muestra la configuración de los indicadores de código:
 
-![PyLint Python3](https://github.com/decide-dialga/decide/blob/master/resources/codacy-pylint-pattern-list.JPG?raw=true)
-![Bandit](https://github.com/decide-dialga/decide/blob/master/resources/codacy-bandit-pattern-list.JPG?raw=true)
+![PyLint Python3](https://github.com/decide-dialga/decide/blob/master/resources/codacy-pylint-pattern-list.JPG)
+![Bandit](https://github.com/decide-dialga/decide/blob/master/resources/codacy-bandit-pattern-list.JPG)
 
 En el `README.md` hemos incorporado los badges que provee codacy para reflejar el nivel de calidad del código generado.
 
-![Badges de calidad e integración continua](https://github.com/decide-dialga/decide/blob/master/resources/badges-decide-dialga.JPG?raw=true)
+![Badges de calidad e integración continua](https://github.com/decide-dialga/decide/blob/master/resources/badges-decide-dialga.JPG)
 
 ### Flake8
 
@@ -183,6 +199,9 @@ NOTA: Posteriormente se eliminará la notación `--exit-zero`, que permite hacer
 Es una plataforma para el despliegue de proyectos.
 
 El milestone 3 del proyecto decide del subgrupo decide-dialga, está desplegado [aquí](https://decide-dialga-m3.herokuapp.com/).
+
+---
+---
 
 ## Indicadores de calidad de los builds que ha utilizado para guiar su proceso
 
@@ -213,3 +232,6 @@ El milestone 3 del proyecto decide del subgrupo decide-dialga, está desplegado 
 - **Hacer pruebas de nuevas funcionalidades:**
 
     Los nuevos incrementos funcionales deben tener al menos una prueba creada para obtener una buena cobertura de tests.
+
+---
+---
