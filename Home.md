@@ -3,7 +3,7 @@
 **Decide-Dialga** es la organización que se va a encargar de evolucionar el software de decide. Ésta organización estará compuesta por cuatro equipos:
 
 - Autenticación - Coordinador: [Flores Cabra, Raimundo](https://github.com/cavernaryBeast)
-- Votación - Coordinador: [Apellidos, Nombre](https://github.com/user)
+- Votación - Coordinador: [Nolé Anguita, Antonio](https://github.com/antnolang)
 - Post-procesado - Coordinador: [Apellidos, Nombre](https://github.com/user)
 - Visualización - Coordinador: [Ortiz Aguilar, Sergio](https://github.com/serortagu)
 
