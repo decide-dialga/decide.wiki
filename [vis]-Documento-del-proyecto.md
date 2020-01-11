@@ -81,7 +81,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 3| 240 | 6 | 8 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Dark mode
-[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 6 | 4 | 134 | 0 | #16(https://github.com/decide-dialga/decide/issues/16), #17(https://github.com/decide-dialga/decide/issues/17), #18(https://github.com/decide-dialga/decide/issues/18), #56(https://github.com/decide-dialga/decide/issues/56) | Voting representation in charts
+[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 4 | 170 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
@@ -102,10 +102,36 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
   * **Issues**:
     * Issue [#18](https://github.com/decide-dialga/decide/issues/18), Issue [#23](https://github.com/decide-dialga/decide/issues/23), Issue [#29](https://github.com/decide-dialga/decide/issues/29), Issue [#35](http), Issue [#40](https://github.com/decide-dialga/decide/issues/40), Issue [#53](https://github.com/decide-dialga/decide/issues/53), Issue [#55](https://github.com/decide-dialga/decide/issues/55), Issue [#68](https://github.com/decide-dialga/decide/issues/68)
 
-* **Miembro del equipo:** [Apellidos, Nombre](https://github.com/otro)
-  * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
+* **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
+  * **Incremento:** Modo oscuro y el uso de cookies para mantenerlo.
   * **Horas**: 60 Horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=tu_usuario)
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  * **LoC**: 240
+  * **Tests**:
+    * Test 1 (Tipo): Descripción del test 
+    * Test 2 (Tipo): Descripción del test 
+    * Test 3 (Tipo): Descripción del test 
+    * Test 4 (Tipo): Descripción del test 
+    * Test 5 (Tipo): Descripción del test 
+    * Test 6 (Tipo): Descripción del test 
+  * **Issues**:
+    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+
+* **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
+  * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
+  * **Horas**: 20
+  * **Commits**: 4 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
+  * **LoC**: 170
+  * **Tests**:
+    * Test 1 (Vista): Se ha realizado un test que comprobaba si existía un canvas para ver los resultados de las votaciones (comentado pues existía problemas a la hora de ejecutar los test en travis).
+    * Test 2 (Tipo): Se ha realizado un test que comprobaba si existía un campo desplegable en la vista para cambiar el tipo de gráfica (comentado pues existía problemas a la hora de ejecutar los test en travis).
+  * **Issues**:
+    * Issue [#16](https://github.com/decide-dialga/decide/issues/16), Issue [#17](https://github.com/decide-dialga/decide/issues/17), Issue [#56](https://github.com/decide-dialga/decide/issues/56), Issue [#124](https://github.com/decide-dialga/decide/issues/124)
+
+* **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
+  * **Incremento:** Exportar los resultados de las votaciones.
+  * **Horas**: 60 Horas
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
   * **LoC**: 240
   * **Tests**:
     * Test 1 (Tipo): Descripción del test 
@@ -117,12 +143,43 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
   * **Issues**:
     * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
   
+* **Miembro del equipo:** [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila)
+  * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
+  * **Horas**: 60 Horas
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
+  * **LoC**: 240
+  * **Tests**:
+    * Test 1 (Tipo): Descripción del test 
+    * Test 2 (Tipo): Descripción del test 
+    * Test 3 (Tipo): Descripción del test 
+    * Test 4 (Tipo): Descripción del test 
+    * Test 5 (Tipo): Descripción del test 
+    * Test 6 (Tipo): Descripción del test 
+  * **Issues**:
+    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+
+* **Miembro del equipo:** [Agustín González, Pedro Agustín](https://github.com/pedroswe)
+  * **Incremento:** Compartir información de la votación por redes sociales.
+  * **Horas**: 60 Horas
+  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
+  * **LoC**: 240
+  * **Tests**:
+    * Test 1 (Tipo): Descripción del test 
+    * Test 2 (Tipo): Descripción del test 
+    * Test 3 (Tipo): Descripción del test 
+    * Test 4 (Tipo): Descripción del test 
+    * Test 5 (Tipo): Descripción del test 
+    * Test 6 (Tipo): Descripción del test 
+  * **Issues**:
+    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
   * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
 
 ## 3.- Integración con otros equipos
 Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Dialga, La integración entre los equipos es mediante un repositorio común.
