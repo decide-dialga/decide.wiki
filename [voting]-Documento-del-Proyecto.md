@@ -79,7 +79,7 @@ Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho 
 Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto (`auth`, `postproc`, `vis `y `voting`), estas ramas contendran una versión estable de cada una de las nuevas funcionalidades desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
 > [subsistema]-feature/[nombre de la funcionalidad/mejora]
 
-Los desarrolladores realizarán un commit a su rama `feature` una vez por semana mínimo desde que empiezan a desarrollar dicha funcionalidad. Los commits deben seguir el siguiente patrón:
+Los desarrolladores realizarán un commit a su rama `feature` una vez por semana mínimo desde que empiezan a desarrollar dicha funcionalidad. Los commits deben seguir el siguiente patrón (ejemplo para nuestro subsistema):
 
 ```
 [<tipo>](voting) <Titulo>
@@ -88,10 +88,18 @@ Los desarrolladores realizarán un commit a su rama `feature` una vez por semana
 # Línea en blanco
 <Pie>
 ```
+Un ejemplo real siguiendo la plantilla de commits sería el siguiente [38a95c9](https://github.com/decide-dialga/decide/commit/38a95c9e7e925e7c26b39e2e98c988cbebb35984):
+![image](https://user-images.githubusercontent.com/36482719/72211404-11365400-34cb-11ea-9421-a5d0650b68ac.png)
 
 Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un Pull Request a la rama del subsistema del que forma parte, dichos Pull Request deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. 
 
+Ejemplo de [pull request](https://github.com/decide-dialga/decide/pull/125) creado desde la rama voting:
 
+![image](https://user-images.githubusercontent.com/36482719/72211530-3c21a780-34cd-11ea-818e-9bfc13e20f18.png)
+
+Se deja una referencia a la gestión del código común a todos los subsistemas que componen el proyecto Decide-Dialga donde podrá encontrar el proceso detallado de las pautas que se deben adoptar para llevar unas buenas prácticas.
+
+[Gestión del código del proyecto Decide-Dialga](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 
 ## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
