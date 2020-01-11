@@ -81,7 +81,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 3| 240 | 6 | 8 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Dark mode
-[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 4 | 170 | 0 | 4 | Voting representation in charts
+[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
@@ -120,8 +120,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 20
-  * **Commits**: 4 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
-  * **LoC**: 170
+  * **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
+  * **LoC**: 217++ 19--
   * **Tests**:
     * Test 1 (Vista): Se ha realizado un test que comprobaba si existía un canvas para ver los resultados de las votaciones (comentado pues existía problemas a la hora de ejecutar los test en travis).
     * Test 2 (Tipo): Se ha realizado un test que comprobaba si existía un campo desplegable en la vista para cambiar el tipo de gráfica (comentado pues existía problemas a la hora de ejecutar los test en travis).
