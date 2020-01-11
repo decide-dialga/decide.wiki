@@ -232,7 +232,7 @@ Por último, una vez se tenga todo configurado hay que tener en cuenta que antes
 
 En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta _bin_ ejecutar el comando `source ./activate`. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando `python ./manage.py runserver 0.0.0.0:PUERTO` en la carpeta _decide_ del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8000 o el 8080). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
 
-## 7.- Gestión de incidencias (1.500 palabras aproximadamente)
+## 7.- Gestión de incidencias [COMÚN] (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -246,18 +246,18 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
-## 8.- Gestión del código fuente (1.500 palabras aproximadamente)
+## 8.- Gestión del código fuente [COMÚN] (1.500 palabras aproximadamente)
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
-## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+## 9.- Gestión de la construcción e integración continua [COMÚN] (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
 
-## 10.- Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+## 10.- Gestión de liberaciones, despliegue y entregas [COMÚN] (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 * Proceso definido para el despliegue
