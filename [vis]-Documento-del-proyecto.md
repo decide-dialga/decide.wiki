@@ -185,6 +185,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Dialga, La integración entre los equipos es mediante un repositorio común denominado [Dedice-dialga](https://github.com/decide-dialga/decide).
 Está integración se ha hecho posible gracias a los coordinadores de cada grupo que han tenido reuniones periódicas para establecer y coordinar correctamente el repositorio.
 
+Dentro del repositorio cada equipo tiene su rama, cada miembro de los equipos tiene su propia rama para sus feature, se estableció semanalmente el merge hacia developer y a master, sacando la build. La gestión de está integración se encuentra definida paso a paso en el documento de [Gestión de la construcción e integración continua](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua). 
+
 Dentro del repositorio se encuentran:
 * [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth) - [Flores Cabra, Raimundo](https://github.com/cavernaryBeast) (coordinador)
 * [decide-dialga-postproc](https://github.com/orgs/decide-dialga/teams/decide-dialga-postproc) - [Apellidos, Nombre](https://github.com/user) (coordinador) :  Recibimos los datos de este equipo. 
