@@ -70,9 +70,28 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
 ## 8.- Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+En todo proyecto de desarrollo informático existen diversas técnicas de gestión del código fuente que nos permite realizar un control y gestión de las distintas versiones que han tenido los ficheros existentes.
+
+Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho flujo establece que debe haber dos ramas principales: `master `y `develop`.
+* Master: Contiene una versión estable del proyecto preparado para su puesta en producción.
+* Develop: Contiene una versión del código que debe ser comprobada antes de su puesta en producción. 
+
+Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto (`auth`, `postproc`, `vis `y `voting`), estas ramas contendran una versión estable de cada una de las nuevas funcionalidades desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
+> [subsistema]-feature/[nombre de la funcionalidad/mejora]
+
+Los desarrolladores realizarán un commit a su rama `feature` una vez por semana mínimo desde que empiezan a desarrollar dicha funcionalidad. Los commits deben seguir el siguiente patrón:
+
+```
+[<tipo>](voting) <Titulo>
+# Línea en blanco
+<Descripción>
+# Línea en blanco
+<Pie>
+```
+
+Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un Pull Request a la rama del subsistema del que forma parte, dichos Pull Request deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. 
+
+
 
 ## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
