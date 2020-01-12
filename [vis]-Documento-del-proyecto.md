@@ -58,18 +58,18 @@ Foto | Nombre | Cargo(s) | Ponderación
 
 # Apartados del documento
 ## Índice
-1. [Resumen ejecutivo](http://)
-2. [Indicadores del proyecto](http)
-3. [Integración con otros equipos](http)
-4. [Descripción del sistema](http)
-5. [Visión global del proceso de desarrollo](http)
-6. [Entorno de desarrollo](http)
-7. [Gestión de incidencias](http)
-8. [Gestión del código fuente](http)
-9. [Gestión de la construcción e integración continua](http)
-10. [Gestión de liberaciones, despliegue y entregas](http)
-11. [Ejercicio de propuesta de cambio](http)
-12. [Conclusiones y trabajo futuro](http)
+1. [Resumen ejecutivo]()
+2. [Indicadores del proyecto](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#2--indicadores-del-proyecto)
+3. [Integración con otros equipos](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#3--integraci%C3%B3n-con-otros-equipos)
+4. [Descripción del sistema](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#4--descripci%C3%B3n-del-sistema)
+5. [Visión global del proceso de desarrollo]()
+6. [Entorno de desarrollo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#6--entorno-de-desarrollo)
+7. [Gestión de incidencias]()
+8. [Gestión del código fuente]()
+9. [Gestión de la construcción e integración continua]()
+10. [Gestión de liberaciones, despliegue y entregas]()
+11. [Ejercicio de propuesta de cambio](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#11--ejercicio-de-propuesta-de-cambio)
+12. [Conclusiones y trabajo futuro](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#12--conclusiones-y-trabajo-futuro)
 
 ## 1.- Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
