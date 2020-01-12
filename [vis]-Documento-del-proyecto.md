@@ -80,7 +80,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
+[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 15 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 57 | 17 | 326++ 97-- | 4 | 8 | Dark mode & cookie
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 44 | 8 | 217++ 19-- | 2 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 32 | 2 | 100++ 21-- | 0 | 2 | Export voting results
@@ -116,7 +116,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 59 Horas (25+14+12+8)
-  * **Commits**: 12 - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
+  * **Commits**: 15 - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
   * **LoC**: 295++  70--
   * **Tests**: 0
   * **Issues**: 11 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aserortagu+)
