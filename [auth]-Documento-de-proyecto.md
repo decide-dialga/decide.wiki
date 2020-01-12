@@ -42,7 +42,7 @@
 11. [Ejercicio de propuesta de cambio](http)
 12. [Conclusiones y trabajo futuro](http)
 
-## 1.- Resumen ejecutivo (800 palabras aproximadamente)
+## 1.- Resumen ejecutivo
 Para que este apartado sea lo más explicativo posible, vamos a resumir lo hecho durante todo el proyecto en varios puntos:
 1. Consolidación del equipo: Para empezar, lo primero que hicimos fue dedicar tiempo a conocernos entre nosotros. Sabemos que es mucho más fácil trabajar con alguien que conoces que con un desconocido. Por tanto ese fue nuestro primer paso durante el desarrollo del proyecto.
 
