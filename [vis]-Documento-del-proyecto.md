@@ -167,20 +167,13 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **Tests**: 0
   * **Issues**: 5 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3AMikhadelAguila)
     
-* **Miembro del equipo:** [Agustín González, Pedro Agustín](https://github.com/pedroswe)
+* **Miembro del equipo:** [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
   * **Horas**: 60 horas
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
-  * **Tests**:
-    * Test 1 (Tipo): Descripción del test 
-    * Test 2 (Tipo): Descripción del test 
-    * Test 3 (Tipo): Descripción del test 
-    * Test 4 (Tipo): Descripción del test 
-    * Test 5 (Tipo): Descripción del test 
-    * Test 6 (Tipo): Descripción del test 
-  * **Issues**:
-    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+  * **Tests**: 0
+  * **Issues**:6 [Historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
