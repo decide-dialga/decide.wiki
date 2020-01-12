@@ -122,19 +122,16 @@ por ejemplo: _57 Horas (40+4+6+7)_
   * **Issues**: 11 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aserortagu+)
 
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
-  * **Incremento:** Modo oscuro y el uso de cookies para mantenerlo.
+  * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
   * **Horas**: 60 Horas
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 240
   * **Tests**:
-    * Test 1 (Tipo): Descripción del test 
-    * Test 2 (Tipo): Descripción del test 
-    * Test 3 (Tipo): Descripción del test 
-    * Test 4 (Tipo): Descripción del test 
-    * Test 5 (Tipo): Descripción del test 
-    * Test 6 (Tipo): Descripción del test 
-  * **Issues**:
-    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+    * Test 1 (Tipo): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
+    * Test 2 (Tipo): Mismo procedimiento que en el Test 1 pero aplicado al modo claro.
+    * Test 3 (Tipo): Comprueba que se crea la cookie al activar el modo oscuro (_theme=dark_).
+    * Test 4 (Tipo): Verifica que se actualiza la cookie al desactivar el modo oscuro dándole el valor _light_.
+  * **Issues**: 8 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aalbfree)
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
