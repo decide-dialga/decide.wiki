@@ -377,7 +377,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 
 ## 11.- Ejercicio de propuesta de cambio
-Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualizacion. A modo de ejemplo, se va a utilizar la issue Adaptar los botones desplegables al modo oscuro (issue #74).
+Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualización. A modo de ejemplo, se va a utilizar la issue  (issue #74).
 
 Los pasos que se deben seguir son los siguientes:
 
@@ -391,11 +391,11 @@ Los pasos que se deben seguir son los siguientes:
 
 * Una vez se haya comprobado el buen funcionamiento del cambio, se realiza el commit y en la descripción del commit se pone Closes #IDNumber (en IDNumber la id de la issue creada en el primer paso)
 
-* Se crea un Pull Request desde la rama creada en el segundo paso hacia la rama vis. En revisores se asigna a Sergio Ortiz y a Pedro.
+* Se crea un Pull Request desde la rama creada en el segundo paso hacia la rama vis. En revisores se asigna a Sergio Ortiz y a Pedro Agustín.
 
 * Una vez los revisores hayan aprobado el Pull Request y resuelto los posibles conflictos aceptan al merge hacia la rama vis.
 
-* Para terminar, se cierra la issue y la implementación del cambio queda completada.
+* Para terminar, se cierra la issue y la implementación del cambio queda completada, la tarea se mueve automáticamente hacia la columna **Done**.
 
 ## 12.- Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
