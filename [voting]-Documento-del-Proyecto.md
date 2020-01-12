@@ -28,8 +28,6 @@ Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuan
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Albalat Heredia, Carlos](https://github.com/cramersito) | 40 | [13](https://github.com/decide-dialga/decide/commits/voting?author=cramersito) | 187 | 1 | [3](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Acramersito+) | Eliminación de votos asociados a una votación
@@ -82,9 +80,6 @@ Los cambios realizados son los siguientes:
 
 
 ## 3.- Visión global del proceso de desarrollo 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
-
-
 Para la recopilacion de requisitos hemos acudido a la wiki de la asignatura, de manera mas concretatamente en el pliego de condiciones del proyecto. Éste pliego se puede encontrar en el siguiente [link](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20).
 
 Para la parte de implementación el entorno de desarrollo usado se explica en el siguiente apartado de este documento. Pero siendo más concisos el framework utilizado ha sido Django para realizar la implementación y las pruebas. En el caso de las pruebas se ha acompañado de las herramientas travis y codacy vistas en esta asignatura.
@@ -347,7 +342,7 @@ Con respecto al versionado, otro elemento común a todos los equipos que conform
 * Z: El número del build en Travis
 * YYYY: Año en el que se realiza el build.
 
-## 10.- Ejercicio de propuesta de cambio
+## 9.- Ejercicio de propuesta de cambio
 
 En este apartado se presenta un ejercicio como propuesta concreta de cambio en la que a partir de un cambio que se requiera, se explica paso por paso lo que hay que realizar para llevar a cabo dicho cambio.
 
@@ -365,7 +360,7 @@ Dicho esto, una propuesta de cambio suponiendo que el mismo usuario la va a real
 
 6. Repetir hasta que se pueda mergear.
 
-## 11.- Conclusiones y trabajo futuro
+## 10.- Conclusiones y trabajo futuro
 Durante la realización de las mejoras correspondientes en el proyecto Decide durante el curso 2019-2020 se han desarrollado diversos retos a la hora de abordar la coordinación entre todos los subsistemas existentes en Decide-Dialga. Estos retos han servido como aprendizaje para futuros proyectos ya que se ha tenido que estar en constante comunicación con numerosos coordinadores que, a su vez, han tenido que trasladarles a sus equipos la información oportuna. 
 
 Otro de los puntos de aprendizaje ha sido la visión global que se obtiene a la hora de realizar una modificación en el proyecto, teniendo que realizar todo el proceso desde la apertura de la incidencia en GitHub hasta su puesta en producción, así como todo lo relativo a gestión del código, esta última como punto importante al haber tanto subsistemas involucrados en el proyecto.
