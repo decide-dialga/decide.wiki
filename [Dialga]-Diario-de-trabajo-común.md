@@ -1,6 +1,3 @@
-***
-/// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
-***
 # Acta de reunión: 29/12/2019
 
 Basándonos en el Issue abierto por nuestro compañero antnolang, hemos llevado a cabo una reunión con el fin llegar a un acuerdo respecto a los distintos puntos listados en el Issue.
@@ -9,46 +6,19 @@ Los puntos a discutir son los siguientes:
 
 * ## Definir cuándo deben hacerse los merge desde las ramas de equipo a develop y desde develop a master.
 
-Cada pull-request debe tener una linea descriptiva de cada incremento o funcionalidad implementada. Vamos a examinar los dos tipos de pull-request que usaremos.
-### 1. Pull-request de subsistema a develop: 
-Los coordinadores crearán los pull-request a develop y asignarán a estos dos revisores del equipo del subsistema en cuestión.
+* ## Pull-request de subsistema a develop: 
 
-En el pull-request del subsistema a develop se debe indicar que es lo que debe hacer el revisor (de manera escueta) para probar la funcionalidad implementada
-
-El viernes de cada semana, cada subsistema debe tener el pull-request de su rama a develop. Ese mismo día, los encargados(revisores) #1 y #2 deben publicar (si ocurriese el caso) las issues correspondientes antes de las 00:00. En caso de que hubiese issues, el subsistema afectado debe solventarlas antes del sábado a las 00:00. 
-
-Si el domingo existiensen nuevas issues se comunicarían con alta prioridad al susbistema para arreglarla antes de las 16:00. (Si hubiese algún tipo de problema no contemplado aquí, se prodecería a gestionar el problema de manera manual)
-
-### 2. Pull-request de develop a master: 
-El pull-request será creado por uno de los coordinadores y tendrá como revisor a otro de los coordinadores de los distintos subsistemas.
-
-El domingo por la tarde, se procederá a hacer el merge de la rama develop a master mediante un pull-request de uno de los coordinadores y deberá ser aceptado por otro coordinador.
+* ## Pull-request de develop a master: 
 
 * ## Aclarar si deben eliminarse las ramas feature subidas en el repositorio y cuándo.
 
-Las ramas se eliminarán  semanalmente cuando se haga el merge hacia develop (los encargados de eliminarlas serán los coordinadores) y todo esté correcto. En caso de que haya que arreglar o añadir alguna mejora, crear la issue con el mismo nombre de feature que la anterior pero en vez de indicar feature, indicar fix.
-
 * ## Actualización de las ramas de cada subsistema.
-
-Una vez que se integra todo en develop y se solucionan los conflictos, se hace un merge a master. Una vez tengamos una versión funcional en master, debe hacerse otro merge a las ramas de equipo para tener los últimos cambios añadidos antes de seguir trabajando.
-
-El merge de la rama master hacia la rama de cada subsistema se hace el domingo entre   las 21:00 y las 00:00, los encargados son los coordinadores de cada subsistema.
 
 * ## Utilización de etiquetas para los pull-request.
 
-Las etiquetas en los pull-request serán obligatorias desde cada rama del subsistema a develop. Dentro de la rama del subsistema será opcional.
-
 * ## Formato para las ramas feature.
 
-> subsistema-feature/descripcionFeautre
-
-> subsistema-fix/descripcionFeature
-
 * ## Pull-request no pasa las revisiones.
-
-En caso de que el pull-request no supere las pruebas, mediante comentarios en el mismo pull-request se indica el problema y se arregla, para que la comunicación sea rápida y fluida.
-
-El pull-request se actualiza automáticamente al hacer un nuevo commit, por lo tanto no es necesario cerrarlo y volverlo a abrir.
 
 * ## Documentación común y propia.
 
@@ -63,7 +33,7 @@ Las reuniones entre subsistemas deberán quedar reflejadas en el documento actua
 Se ha contactado con ellos de todas las formas posibles y no han mostrado interés por su parte. Se les dará una fecha límite para ponerse en contacto y volver a trabajar en equipo. Dicha fecha será el domingo 29 de diciembre de 2019.
 
 ***
-/// EL ACTA DE ARRIBA SE DEBE SIMPLIFICAR ///
+Podemos ver los puntos hasta lo comentado en Documentación común y propia en [Gestión del Código](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 ***
 # Resumen de total de reuniones comunes empleadas en Decide-Dialga
 * Total de reuniones: 5
