@@ -100,6 +100,14 @@ Total loc: 153614
 | pabpazjim        |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
 | supremmaer       |     0 |      4 |      0 | 0.0/ 3.1/ 0.0   |
 ```
+Y del comando `git log --author="username" --pretty=tformat: --numstat`, el cual muestra una lista que sigue el siguiente formato:
+
+```
+AA EE Archivo
+```
+- AA: Líneas de código añadidas
+- EE: Líneas de códigos eliminadas
+- Archivo: Archivo afectado por los cambios
 
 De la tabla anterior se han quitado líneas debido a que hay miembros del equipo que se le han atribuido más líneas de código por haber añadido librerías de terceros, entre otros..., para que el número de líneas de código solo sean aquellas líneas válidas para este indicador.
 
