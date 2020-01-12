@@ -6,11 +6,9 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-* [Albalat Heredia, Carlos](https://github.com/cramersito)
-* [Gómez Aguilera, Francisco](https://github.com/fr4231gm)
-* [Nolé Anguita, Antonio](https://github.com/antnolang)
-* [Prieto Cordero, Lourdes](https://github.com/Lourdespc)
-* [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli)
+* [Albalat Heredia, Carlos](https://github.com/cramersito) 10
+* [Nolé Anguita, Antonio](https://github.com/antnolang) 10
+* [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) 10
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide)
@@ -167,12 +165,22 @@ En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que
 ## 6.- Gestión del código fuente
 En todo proyecto de desarrollo informático existen diversas técnicas de gestión del código fuente que nos permite realizar un control y gestión de las distintas versiones que han tenido los ficheros existentes.
 
-Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho flujo establece que debe haber dos ramas principales: `master `y `develop`.
-* Master: Contiene una versión estable del proyecto preparado para su puesta en producción.
-* Develop: Contiene una versión del código que debe ser comprobada antes de su puesta en producción. 
+La gestión del código fuente es igual para todos los subsistemas que componen el proyecto Decide-Dialga ya que es un apartado que ha sido coordinado y que se le ha puesto especial enfasis para su correcto desarrollo por su nivel de importancia.
 
-Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto (`auth`, `postproc`, `vis `y `voting`), estas ramas contendran una versión estable de cada una de las nuevas funcionalidades desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
+A continuación se va a realizar una explicación de cómo se ha llevado a cabo este apartado dentro del subsistema votación:
+
+Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho flujo establece que debe haber dos ramas principales: `master `y `develop`.
+
+* Master: Contiene una versión estable del proyecto preparado para su puesta en producción. Nadie puede realizar ningún commit hacia dicha rama, sólo se podrá crear Pull Requests para su posterior revisión.
+* Develop: Contiene una versión del código que debe ser comprobada antes de su puesta en producción. Al igual que ocurre con la rama master, ningún miembro del equipo podrá realizar un commit, sólo Pull Requests. 
+
+Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto, en nuestro caso hemos creado un rama llamada `voting`que contendrá una versión estable de cada una de las nuevas funcionalidades o mejoras desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
+
 > [subsistema]-feature/[nombre de la funcionalidad/mejora]
+
+Un ejemplo de rama de mejora para el subsistema voting sería:
+
+> voting-feature/senate_candidates_input
 
 Los desarrolladores realizarán un commit a su rama `feature` una vez por semana mínimo desde que empiezan a desarrollar dicha funcionalidad. Los commits deben seguir el siguiente patrón (ejemplo para nuestro subsistema):
 
