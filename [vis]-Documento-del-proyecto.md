@@ -9,7 +9,7 @@
 Foto | Nombre | Cargo(s) | Ponderación
 :-------------: | ------------- | ------------- | :-------------: |
 <img src="https://i.imgur.com/hyvS5pP.png" width="75px" height="auto"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | Desarrollador | 10
-<img src="https://i.imgur.com/g5a6dO0.png" width="75px" height="auto"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | Desarrollador | 10
+<img src="https://i.imgur.com/h1afPGp.png" width="75px" height="auto"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | Desarrollador | 10
 <img src="https://i.imgur.com/W66mMom.png" width="75px" height="auto"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | Revisor y desarrollador| 10
 <img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="auto"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | Desarrollador | 10
 <img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="auto"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | Coordinador, revisor y desarrollador| 10
@@ -109,7 +109,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
   * **Incremento:** Exportar los resultados de las votaciones.
   * **Horas**: 32 horas (15 + 17)
-  * **Commits**: 2 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
+  * **Commits**: 2 [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
   * **LoC**: 100++ 21--
   * **Tests**: 0
   * **Issues**: 3 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3Acarlosrb96)
