@@ -124,7 +124,7 @@ por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
   * **Horas**: 60 Horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  * **Commits**: 16 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 240
   * **Tests**:
     * Test 1 (Vista): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
