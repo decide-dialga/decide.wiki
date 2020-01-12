@@ -34,9 +34,9 @@ Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuan
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Albalat Heredia, Carlos](https://github.com/cramersito) | HH | [13](https://github.com/decide-dialga/decide/commits/voting?author=cramersito) | YY | ZZ | II | Descripción breve 
-[Nolé Anguita, Antonio](https://github.com/antnolang) | HH | [19](https://github.com/decide-dialga/decide/commits/voting?author=antnolang) | YY | ZZ | II | Procesamiento del fichero de candidatos para el senado
-[Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) | HH | [18](https://github.com/decide-dialga/decide/commits/voting?author=ferruipli) | YY | ZZ | II | Descripción breve 
+[Albalat Heredia, Carlos](https://github.com/cramersito) | HH | [13](https://github.com/decide-dialga/decide/commits/voting?author=cramersito) | YY | ZZ | [3](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Acramersito+) | Descripción breve 
+[Nolé Anguita, Antonio](https://github.com/antnolang) | HH | [19](https://github.com/decide-dialga/decide/commits/voting?author=antnolang) | YY | ZZ | [9](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aantnolang) | Procesamiento del fichero de candidatos para el senado
+[Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) | HH | [18](https://github.com/decide-dialga/decide/commits/voting?author=ferruipli) | YY | ZZ | [4](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aferruipli+) | Descripción breve 
 **TOTAL** | tHH  | 50| tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
