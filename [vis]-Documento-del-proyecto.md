@@ -140,7 +140,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **LoC**: 217++ 19--
   * **Tests**:
     * Test 1 (Vista): Se ha realizado un test que comprobaba si existía un canvas para ver los resultados de las votaciones (comentado pues existía problemas a la hora de ejecutar los test en travis).
-    * Test 2 (Tipo): Se ha realizado un test que comprobaba si existía un campo desplegable en la vista para cambiar el tipo de gráfica (comentado pues existía problemas a la hora de ejecutar los test en travis).
+    * Test 2 (Vista): Se ha realizado un test que comprobaba si existía un campo desplegable en la vista para cambiar el tipo de gráfica (comentado pues existía problemas a la hora de ejecutar los test en travis).
   * **Issues**: 4 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aisergio97)
 
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
