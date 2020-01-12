@@ -200,6 +200,8 @@ Es una plataforma para el despliegue de proyectos.
 
 El milestone 3 del proyecto decide del subgrupo decide-dialga, está desplegado [aquí](https://decide-dialga-m3.herokuapp.com/).
 
+Se ha optado por una configuración de despliegue en Heroku desde travis, aprovechando la posibilidad de configurar en **travis.yml** su despliegue. Para ello, cuando se realiacen *push* o *pull-request* en la rama **master**, se ejecutará un build de travis que realizará un *commit* en la rama **production** y posteriormente, empleando la estrategia de despliegue mediante git en heroku, se realizará un *push* hacia el repositorio de heroku, donde se desplegará la aplicación.
+
 ---
 ---
 
