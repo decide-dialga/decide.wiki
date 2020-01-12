@@ -196,10 +196,8 @@ Se deja una referencia a la gestión del código común a todos los subsistemas 
 [Gestión del código del proyecto Decide-Dialga](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 
 ## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+
+En el siguiente [link](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua), aparece toda la información acerca de este apartado, en la que se han fijado todos los integrantes del repositorio decide-dialga. 
 
 ## 10.- Gestión de liberaciones, despliegue y entregas
 Para el despliegue de nuestro proyecto se usará la herramienta Heroku, la cual es una empresa que ofrece "Plataformas como servicios" y nos permite despreocuparnos de tareas de mantenimiento de infraestructura (por ejemplo de aprovisionamiento y administración de servidores) de las soluciones que ofrecen "Infraestructura como Servicio" (Amazon EC2).
