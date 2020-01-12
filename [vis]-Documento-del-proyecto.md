@@ -215,7 +215,7 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
-## 6.- Entorno de desarrollo _[EN REVISIÓN]_
+## 6.- Entorno de desarrollo
 
 Los seis miembros del equipo Decide-Dialga-Visualización usan la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
 
