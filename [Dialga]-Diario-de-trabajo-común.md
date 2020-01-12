@@ -108,3 +108,17 @@ Se ha contactado con ellos de todas las formas posibles y no han mostrado inter�
     - Release2 (10-12 de enero): Voting. 
     - Release3 _Provisional_  (13-15 de enero): Auth.
 * Empezar a realizar test comunes la semana del 6-12 de enero.
+
+## ACTA 2020-01-05
+* Duración: 1 horas y 30 minutos.
+* Asistentes: Ortiz Aguilar, Sergio; Flores Cabra, Raimundo.
+* Acuerdos tomados:
+  * **Acuerdo 2020-01-05.A1:** Revisar y reparar conflictos del merge de develop a master
+  * **Acuerdo 2020-01-05.A2:** Sacar release primera semana M3
+
+## ACTA 2020-01-12
+* Duración: 1 horas y 30 minutos.
+* Asistentes: Ortiz Aguilar, Sergio; Flores Cabra, Raimundo; Nolé Anguita, Antonio.
+* Acuerdos tomados:
+  * **Acuerdo 2020-01-12.A1:** Revisar y reparar conflictos del merge de develop a master
+  * **Acuerdo 2020-01-12.A2:** Sacar release segunda semana M3
