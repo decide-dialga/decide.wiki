@@ -377,7 +377,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 
 ## 11.- Ejercicio de propuesta de cambio
-Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualización. A modo de ejemplo, se va a utilizar la issue  (issue #74).
+Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualización. A modo de ejemplo, se va a utilizar la issue [Adaptar los botones desplegables al modo oscuro](https://github.com/decide-dialga/decide/issues/74) (issue #74).
 
 Los pasos que se deben seguir son los siguientes:
 
