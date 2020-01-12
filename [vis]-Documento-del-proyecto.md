@@ -82,7 +82,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 41 | 17 | 326++ 97-- | 4 | 8 | Dark mode & cookie
-[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 29 | 8 | 217++ 19-- | 0 | 4 | Voting representation in charts
+[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 29 | 8 | 217++ 19-- | 2 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | XX | YY | ZZ | II | Social share data & travis configuration
@@ -124,7 +124,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
   * **Horas**: 41 horas (23+1+11+6)
-  * **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  * **Commits**: 17 [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 326++ 97--
   * **Tests**:
     * Test 1 (Vista): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
@@ -136,13 +136,12 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 29 horas (20+2+3+4)
-  * **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
+  * **Commits**: 8 [Acceder a historial de commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
     * Test 1 (Vista): Se ha realizado un test que comprobaba si existía un canvas para ver los resultados de las votaciones (comentado pues existía problemas a la hora de ejecutar los test en travis).
     * Test 2 (Tipo): Se ha realizado un test que comprobaba si existía un campo desplegable en la vista para cambiar el tipo de gráfica (comentado pues existía problemas a la hora de ejecutar los test en travis).
-  * **Issues**:
-    * Issue [#16](https://github.com/decide-dialga/decide/issues/16), Issue [#17](https://github.com/decide-dialga/decide/issues/17), Issue [#56](https://github.com/decide-dialga/decide/issues/56), Issue [#124](https://github.com/decide-dialga/decide/issues/124)
+  * **Issues**: 4 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aisergio97)
 
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
   * **Incremento:** Exportar los resultados de las votaciones.
