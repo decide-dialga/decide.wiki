@@ -268,11 +268,6 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 |---------|-----------|
 |[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-git-)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-gitkraken)|
 
-## Installing VSCode <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="50" height="50">
-
-[Installation instructions for every host](https://code.visualstudio.com/docs/setup/setup-overview)
-To install VSCode in W10 use this [link](https://code.visualstudio.com/docs/?dv=win64user)
-
 ## 7.- Gestión de incidencias [COMÚN] (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
