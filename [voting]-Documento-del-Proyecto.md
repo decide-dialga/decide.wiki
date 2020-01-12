@@ -17,7 +17,7 @@
 
 # Apartados del documento
 
-## 1.- Resumen ejecutivo (800 palabras aproximadamente)
+## 1.- Resumen ejecutivo 
 Los cambios del proyecto se han centrado en especializar el sistema para llevar a cabo las votaciones para el Senado. Empezamos el proyecto con un sistema muy genérico para hacer votaciones de diversos tipos. Sin embargo, esta generalidad hacía que hubiera casos de uso que fueran más trabajosos de lo que podrían ser o que existieran modelos de datos que permitían estados que no eran consistentes para el caso concreto de votaciones para el Senado.
 
 Para este proyecto se presupone que se recibirá un listado con todos los candidatos de todos los partidos políticos para cada una de las provincias. Estos candidatos son los elegidos en base a unas elecciones primarias en cada uno de los partidos políticos. La principal funcionalidad implementada gira en torno a esto: crear las votaciones de forma automática a partir de un fichero de candidatos para el Senado.
@@ -35,7 +35,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Albalat Heredia, Carlos](https://github.com/cramersito) | 40 | [13](https://github.com/decide-dialga/decide/commits/voting?author=cramersito) | 187 | 1 | [3](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Acramersito+) | Eliminación de votos asociados a una votación
 [Nolé Anguita, Antonio](https://github.com/antnolang) | 63.59 | [19](https://github.com/decide-dialga/decide/commits/voting?author=antnolang) | 224 | 0 | [9](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aantnolang) | Procesamiento del fichero de candidatos para el senado
 [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) | 50 | [18](https://github.com/decide-dialga/decide/commits/voting?author=ferruipli) | 193 | 4 | [4](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aferruipli+) |  Procesamiento del fichero de candidatos para el senado
-**TOTAL** | tHH  | 50| tYY | tZZ | 16 | 
+**TOTAL** | 153.59  | 50| 604 | 4 | 16 | 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -45,12 +45,18 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+Se ha realizado una integración completa con todos los subsistemas que conforman el equipo Decide-Dialga. Estos subsistemas son: 
 
-## 2.- Descripción del sistema (1.500 palabras aproximadamente)
+* [Auth](https://github.com/decide-dialga/decide) 
+* [Visualización](https://github.com/decide-dialga/decide)
+
+Esta integración conforma desde la compartición del repositorio de código así como de Documentos comúnes y guías que han servido como pasos para realizar el proceso de manera conjunta y similar, siguiendo por parte de todos una misma línea.
+
+A continuación, se referencia a la Documentación común de todos los equipos las cuales se han seguido durante todo el proceso:
+
+[Documentación común Decide-Dialga](https://github.com/decide-dialga/decide/wiki/%5BDialga%5D-Diario-de-trabajo-com%C3%BAn)
+
+## 2.- Descripción del sistema 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 El subsistema Voting se encarga de la administración de los votos, preguntas y respuestas.
@@ -75,7 +81,7 @@ Los cambios realizados son los siguientes:
 
 
 
-## 3.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## 3.- Visión global del proceso de desarrollo 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 
@@ -92,7 +98,7 @@ Para el despliegue y el mantenimiento se ha hecho uso del software Heroku visto 
 
 
 
-## 4.- Entorno de desarrollo (800 palabras aproximadamente)
+## 4.- Entorno de desarrollo 
 Los miembros del equipo han optado por usar sistemas operativos basados en GNU/Linux. La mayoría de los miembros han usado _Oracle Virtual Box 5.2.28_ donde se han instalado
 _Ubuntu Server 18.04 LTS_ , uno de los integrantes al usar de manera local una distribución de Linux llamada _Manjaro 18.1.4_ ha optado por realizar los desarrollos en dicho sistema.
 
@@ -179,7 +185,7 @@ Para desplegar Decide en el entorno virtual lo primero que debemos hacer es:
 
 `python ./manage.py runserver` 
 
-## 5.- Gestión de incidencias (1.500 palabras aproximadamente)
+## 5.- Gestión de incidencias 
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -239,11 +245,11 @@ Se deja una referencia a la gestión del código común a todos los subsistemas 
 
 [Gestión del código del proyecto Decide-Dialga](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 
-## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+## 7.- Gestión de la construcción e integración continua 
 
 En el siguiente [link](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua), aparece toda la información acerca de este apartado, en la que se han fijado todos los integrantes del repositorio decide-dialga. 
 
-## 10.- Gestión de liberaciones, despliegue y entregas
+## 8.- Gestión de liberaciones, despliegue y entregas
 Para el despliegue de nuestro proyecto se usará la herramienta Heroku, la cual es una empresa que ofrece "Plataformas como servicios" y nos permite despreocuparnos de tareas de mantenimiento de infraestructura (por ejemplo de aprovisionamiento y administración de servidores) de las soluciones que ofrecen "Infraestructura como Servicio" (Amazon EC2).
 
 ### Licencia de Software
@@ -341,7 +347,7 @@ Con respecto al versionado, otro elemento común a todos los equipos que conform
 * Z: El número del build en Travis
 * YYYY: Año en el que se realiza el build.
 
-## 11.- Ejercicio de propuesta de cambio
+## 10.- Ejercicio de propuesta de cambio
 
 En este apartado se presenta un ejercicio como propuesta concreta de cambio en la que a partir de un cambio que se requiera, se explica paso por paso lo que hay que realizar para llevar a cabo dicho cambio.
 
@@ -359,7 +365,7 @@ Dicho esto, una propuesta de cambio suponiendo que el mismo usuario la va a real
 
 6. Repetir hasta que se pueda mergear.
 
-## 12.- Conclusiones y trabajo futuro
+## 11.- Conclusiones y trabajo futuro
 Durante la realización de las mejoras correspondientes en el proyecto Decide durante el curso 2019-2020 se han desarrollado diversos retos a la hora de abordar la coordinación entre todos los subsistemas existentes en Decide-Dialga. Estos retos han servido como aprendizaje para futuros proyectos ya que se ha tenido que estar en constante comunicación con numerosos coordinadores que, a su vez, han tenido que trasladarles a sus equipos la información oportuna. 
 
 Otro de los puntos de aprendizaje ha sido la visión global que se obtiene a la hora de realizar una modificación en el proyecto, teniendo que realizar todo el proceso desde la apertura de la incidencia en GitHub hasta su puesta en producción, así como todo lo relativo a gestión del código, esta última como punto importante al haber tanto subsistemas involucrados en el proyecto.
