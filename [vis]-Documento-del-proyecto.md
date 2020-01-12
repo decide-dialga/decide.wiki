@@ -237,7 +237,7 @@ A continuación, explicaremos los cambios que hemos desarrollado dentro del mód
 
 	![](https://i.imgur.com/IcuPLsa.png)
 
-## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## 5.- Visión global del proceso de desarrollo
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 Cuando un componente del equipo, o el equipo en sí, decide realizar un cambio, debe plantear si ese cambio tiene alguna repercusión en alguno de los otros grupos con los que se ha integrado. 
