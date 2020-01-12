@@ -252,9 +252,9 @@ Por último, una vez se tenga todo configurado hay que tener en cuenta que antes
 En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta _bin_ ejecutar el comando `source ./activate`. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando `python ./manage.py runserver 0.0.0.0:PUERTO` en la carpeta _decide_ del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8000 o el 8080). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
 
 # IDE
-| VScode |
-|--------|
-|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
+| VScode | WebStorm |
+|--------|----------|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|[<img src="https://imgur.com/a/KEdFQSF" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
 
 # Tools and Technologies
 
