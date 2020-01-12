@@ -125,7 +125,7 @@ Desglose por miembro y algunos enlaces que van a ayudar
 - **Miembro del equipo:** [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast)
   - **Incremento:** Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login.
   - **Horas**: 41 horas (23+1+11+6)
-  - **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=CavernaryBeast)
+  - **Commits**: 11 [Historial commits](https://github.com/decide-dialga/decide/commits?author=CavernaryBeast)
   - **LoC**: 326++ 97--
   - **Tests:**
   - **Issues**: 13 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
