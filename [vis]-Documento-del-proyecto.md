@@ -41,14 +41,14 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-Foto | Nombre | Ponderación
-:-------------: | ------------- | :-------------: |
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | 10
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 10
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | 10
-<img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="75px"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | 10
-<img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="75px"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 10
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 10
+Foto | Nombre | Cargo(s) | Ponderación
+:-------------: | ------------- | ------------- | :-------------: |
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | Desarrollador | 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | Desarrollador | 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | Revisor y desarrollador| 10
+<img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="auto"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | Desarrollador | 10
+<img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="auto"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | Coordinador, revisor y desarrollador| 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | Desarrollador | 10
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
 * [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
@@ -80,11 +80,11 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
+[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | 16 | YY | 4 | 8 | Dark mode
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
-[Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
+[Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | Colorblind mode
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
