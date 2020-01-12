@@ -84,7 +84,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | 16 | YY | 4 | 8 | Dark mode
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
-[Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | Colorblind mode
+[Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | Colorblind mode
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
@@ -109,9 +109,9 @@ Debido a que se han utilizando distintas herramientas para hacer el cálculo de 
 
 Para representarlo de una forma compacta se sigue el siguiente patrón:
 
-`XX Horas (Desarrollo+Organizacion+Gest.Codigo+Documentación)`,
+`XX Horas (Desarrollo+Organizacion+Gest.Codigo+Documentación)`.
  
-por ejemplo: _57 Horas (40+4+6+7)_
+Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
@@ -159,21 +159,14 @@ por ejemplo: _57 Horas (40+4+6+7)_
   * **Issues**:
     * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
   
-* **Miembro del equipo:** [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila)
+* **Miembro del equipo:** [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 60 Horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
-  * **LoC**: 240
-  * **Tests**:
-    * Test 1 (Tipo): Descripción del test 
-    * Test 2 (Tipo): Descripción del test 
-    * Test 3 (Tipo): Descripción del test 
-    * Test 4 (Tipo): Descripción del test 
-    * Test 5 (Tipo): Descripción del test 
-    * Test 6 (Tipo): Descripción del test 
-  * **Issues**:
-    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
-
+  * **Horas**: 28 (17+4+2+5) Horas
+  * **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
+  * **LoC**: 308++  46--
+  * **Tests**: 0
+  * **Issues**: 5 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3AMikhadelAguila)
+    
 * **Miembro del equipo:** [Agustín González, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
   * **Horas**: 60 Horas
@@ -209,8 +202,32 @@ Dentro del repositorio se encuentran:
 * [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer) - [Ortiz Aguilar, Sergio](https://github.com/serortagu) (coordinador)
 * [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting) - [Nolé Anguita, Antonio](https://github.com/antnolang) (coordinador) 
 
+
+
 ## 4.- Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+El proyecto Decide-Dialga es una aplicación de sistema de voto que responde a la necesidad de la toma de decisiones. Dicha aplicación está basada en el framework de Django. El proyecto está subdividido en distintos módulos independientes (ya que cada módulo no depende de un lenguaje especifico y esto facilita las tareas) que están conectados entre sí mediante una API.
+En el siguiente esquema se puede ver los módulos que componen Decide.
+
+![](https://i.imgur.com/PIKHBHp.png)
+
+A continuación, describimos la función que realiza cada uno de los módulos:
+-	**Auth:** Controla toda la autenticación del sistema y sus votantes, en la primera versión del sistema funcionaba con usuario/contraseña.
+-	**Censo:** Controla quién puede votar y quién ha votado, está relacionado directamente con el módulo de Auth.
+-	**Votación:** Controla todo lo relacionado a las votaciones: las preguntas, las opciones que puede tener estas mismas, y su tipo de voto (si puede ser simple, de elección múltiple o por peso). Además de controlar el inicio, el fin y el recuento de los resultados de cada votación.
+-	**Cabina:** Controla en lugar donde entrará el votante para emitir su voto.
+-	**Mixnet:** Módulo encargado de la parte criptográfica. Esté modulo seria una red de ordenadores (1 a n) que generan una clave compartida en la que sólo se podrán descifrar los votos una vez todos se pongan de acuerdo. 
+-	**PostProc:** Módulo encargado del postprocesado de los votos, se encargan de desarrollar un resultado coherente al tipo de votación aplicando una serie de reglas necesarias dependiendo del tipo de votación que se ha realizado. Entre sus reglas podemos encontrar las siguientes: simple, ley de paridad o ley de d’Hont, entre otras.
+-	**Visualización:** Módulo encargado principalmente del frontend de la aplicación, que se encargará de representar los resultados obtenidos mediante tablas o gráficas de manera visual. 
+-	**Store:** Se encarga del almacenamiento de los datos en la base de datos.
+
+A continuación, explicaremos los cambios que hemos desarrollado dentro del módulo de Visualización:
+
+-	**User – friendly interface:** Se ha realizado una interfaz amigable con el usuario, en la cual podemos observar claramente la información proporcionada. Para este desarrollo se ha utilizado la tecnología [Boostrap 4](https://getbootstrap.com/) para darle esa forma ordenada. Está mejora ha sido implementada por [Sergio Ortiz Aguilar](https://github.com/serortagu)
+-	**Dark mode:** Se ha desarrollado el Dark Mode que cambia la interfaz a modo oscuro, para esto se ha empleado la tecnología JavaScript para desarrollar esta mejora. Está mejora ha sido implementada por [Alberto Guerrero Ramírez](https://github.com/albfree)
+-	**Voting representation in charts:** Se ha implementado en la interfaz un creador de gráficos mediante ChartJs para poder visualizar los datos obtenidos de las encuestas. Se ha usado la tecnología JavaScript y además de la librería [ChartJs](https://www.chartjs.org/) para desarrollar esta mejora. Está mejora ha sido implementada por [Sergio Garrido Domínguez](https://github.com/iSergio97)
+-	**Export voting results:** Se ha implementado la mejora de poder exportar los resultados obtenidos en formatos .csv y formato .pdf, Se ha usado la tecnología JavaScript además de la librería [jsPDF](https://github.com/MrRio/jsPDF) para desarrollar esta mejora. Está mejora ha sido implementada por [Carlos Ruiz Briones](https://github.com/carlosrb96) 
+-	**Colourblind Mode:** Se ha implementado la visualización del gráfico para daltónicos en sus 4 variantes (monocrómatico, deuteranomalía, protanomalía, tritanomalía) para que cualquier persona pueda diferenciar los colores de las gráficas. Además se ha implementado que los gráficas se vean los colores correspondientes a los colores representativos de los partidos políticos.  Se ha usado la tecnología de JavaScript para realizar esta mejora y ha sido implementada por [ Mikhael Ekadasi Del Águila Sánchez](https://github.com/MikhaDelAguila)
+-	**Social Share data:** Se ha implementado la opción de poder compartir mediante redes sociales (Facebook , Twitter, Email, Telegram, Linkedin, Reddit, Slack, Whatsapp), para esto se ha utilizado la tecnología de JavaScript para realizarlo y ha sido implementada por [Pedro Agustín Agustín González](https://github.com/pedroswe) 
 
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
