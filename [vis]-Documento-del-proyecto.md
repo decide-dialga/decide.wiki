@@ -81,7 +81,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
-[Guerrero Ramírez, Alberto](https://github.com/albfree) | 41 | 17 | YY | 4 | 8 | Dark mode & cookie
+[Guerrero Ramírez, Alberto](https://github.com/albfree) | 41 | 17 | 326++ 97-- | 4 | 8 | Dark mode & cookie
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
@@ -125,7 +125,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
   * **Horas**: 41 horas (20+1+14+6)
   * **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
-  * **LoC**: 240
+  * **LoC**: 326++ 97--
   * **Tests**:
     * Test 1 (Vista): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
     * Test 2 (Vista): Mismo procedimiento que en el Test 1 pero aplicado al modo claro.
