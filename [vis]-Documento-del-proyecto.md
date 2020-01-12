@@ -307,36 +307,16 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 |[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://git-scm.com/)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://www.gitkraken.com/)|[<img src="https://i.imgur.com/cFGn037.png" width="100">](https://www.sourcetreeapp.com/)|
 
 ## 7.- Gestión de incidencias
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
-
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
-
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
-
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
-
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+Este apartado se realizó de forma común con los demás grupos integrantes de Decide-Dialga. Lo puedes encontrar [aquí](https://github.com/decide-dialga/decide/wiki/Gestión-de-incidencias)
 
 ## 8.- Gestión del código fuente
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+Este apartado se realizó de forma común con los demás grupos integrantes de Decide-Dialga. Lo puedes encontrar [aquí](https://github.com/decide-dialga/decide/wiki/Gestión-del-código)
 
 ## 9.- Gestión de la construcción e integración continua
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+Este apartado se realizó de forma común con los demás grupos integrantes de Decide-Dialga. Lo puedes encontrar [aquí](https://github.com/decide-dialga/decide/wiki/Gestión-de-la-construcción-e-integración-continua)
 
 ## 10.- Gestión de liberaciones, despliegue y entregas
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+Este apartado se realizó de forma común con los demás grupos integrantes de Decide-Dialga. Lo puedes encontrar [aquí](https://github.com/decide-dialga/decide/wiki/Gestión-de-liberaciones,-despliegue-y-entregas)
 
 ## 11.- Ejercicio de propuesta de cambio
 Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualización. A modo de ejemplo, se va a utilizar la issue [Adaptar los botones desplegables al modo oscuro](https://github.com/decide-dialga/decide/issues/74) (issue #74).
