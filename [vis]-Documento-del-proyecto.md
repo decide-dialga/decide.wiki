@@ -389,11 +389,17 @@ Los pasos que se deben seguir son los siguientes:
 
 * Cuando se comience a desarrollar la issue por la persona que lo tenga asignado debe mover a la columna In progress de GitHub Projects la tarea en cuestión.
 
+![](https://i.imgur.com/E5KfR7e.jpg)
+
 * Cuando se haya realizado el cambio, se debe comprobar que funciona correctamente desplegando la aplicación en el entorno virtual de Python y probándolos, como se explica en el apartado Entorno de desarrollo.
 
 * Una vez se haya comprobado el buen funcionamiento del cambio, se realiza el commit y en la descripción del commit se pone Closes #IDNumber (en IDNumber la id de la issue creada en el primer paso)
 
+![](https://i.imgur.com/3xMrp2X.jpg)
+
 * Se crea un Pull Request desde la rama creada en el segundo paso hacia la rama vis. En revisores se asigna a Sergio Ortiz y a Pedro Agustín.
+
+![](https://i.imgur.com/OBQ906u.jpg)
 
 * Una vez los revisores hayan aprobado el Pull Request y resuelto los posibles conflictos aceptan al merge hacia la rama vis.
 
