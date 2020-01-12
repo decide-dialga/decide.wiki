@@ -84,7 +84,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | 16 | YY | 4 | 8 | Dark mode
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
-[Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 28 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
+[Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
@@ -161,7 +161,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   
 * **Miembro del equipo:** [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 28 (17+4+2+5) Horas
+  * **Horas**: 30 (19+4+2+5) Horas
   * **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
   * **LoC**: 308++  46--
   * **Tests**: 0
@@ -223,11 +223,34 @@ A continuación, describimos la función que realiza cada uno de los módulos:
 A continuación, explicaremos los cambios que hemos desarrollado dentro del módulo de Visualización:
 
 -	**User – friendly interface:** Se ha realizado una interfaz amigable con el usuario, en la cual podemos observar claramente la información proporcionada. Para este desarrollo se ha utilizado la tecnología [Boostrap 4](https://getbootstrap.com/) para darle esa forma ordenada. Está mejora ha sido implementada por [Sergio Ortiz Aguilar](https://github.com/serortagu)
+
+	![](https://i.imgur.com/wg7KrmU.png)
+
 -	**Dark mode:** Se ha desarrollado el Dark Mode que cambia la interfaz a modo oscuro, para esto se ha empleado la tecnología JavaScript para desarrollar esta mejora. Está mejora ha sido implementada por [Alberto Guerrero Ramírez](https://github.com/albfree)
+
+	![](https://i.imgur.com/eE0JLc5.png)
+
 -	**Voting representation in charts:** Se ha implementado en la interfaz un creador de gráficos mediante ChartJs para poder visualizar los datos obtenidos de las encuestas. Se ha usado la tecnología JavaScript y además de la librería [ChartJs](https://www.chartjs.org/) para desarrollar esta mejora. Está mejora ha sido implementada por [Sergio Garrido Domínguez](https://github.com/iSergio97)
+
+	![](https://i.imgur.com/wg7KrmU.png)
+
 -	**Export voting results:** Se ha implementado la mejora de poder exportar los resultados obtenidos en formatos .csv y formato .pdf, Se ha usado la tecnología JavaScript además de la librería [jsPDF](https://github.com/MrRio/jsPDF) para desarrollar esta mejora. Está mejora ha sido implementada por [Carlos Ruiz Briones](https://github.com/carlosrb96) 
+	
+![](https://i.imgur.com/WupuXEE.png)
+
 -	**Colourblind Mode:** Se ha implementado la visualización del gráfico para daltónicos en sus 4 variantes (monocrómatico, deuteranomalía, protanomalía, tritanomalía) para que cualquier persona pueda diferenciar los colores de las gráficas. Además se ha implementado que los gráficas se vean los colores correspondientes a los colores representativos de los partidos políticos.  Se ha usado la tecnología de JavaScript para realizar esta mejora y ha sido implementada por [ Mikhael Ekadasi Del Águila Sánchez](https://github.com/MikhaDelAguila)
+
+	 ![](https://i.imgur.com/YgSPWl8.png)
+
+	 ![](https://i.imgur.com/kYEErnv.png)
+
+	 ![](https://i.imgur.com/tX98vqY.png)
+
+	 ![](https://i.imgur.com/aqlUI2K.png)
+
 -	**Social Share data:** Se ha implementado la opción de poder compartir mediante redes sociales (Facebook , Twitter, Email, Telegram, Linkedin, Reddit, Slack, Whatsapp), para esto se ha utilizado la tecnología de JavaScript para realizarlo y ha sido implementada por [Pedro Agustín Agustín González](https://github.com/pedroswe) 
+
+	![](https://i.imgur.com/IcuPLsa.png)
 
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
