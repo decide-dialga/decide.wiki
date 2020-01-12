@@ -23,16 +23,16 @@ Foto | Nombre | Cargo(s) | Ponderación
 
 # Apartados del documento
 ## Índice
-1. [Resumen ejecutivo]()
+1. [Resumen ejecutivo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#1--resumen-ejecutivo)
 2. [Indicadores del proyecto](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#2--indicadores-del-proyecto)
 3. [Integración con otros equipos](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#3--integraci%C3%B3n-con-otros-equipos)
 4. [Descripción del sistema](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#4--descripci%C3%B3n-del-sistema)
 5. [Visión global del proceso de desarrollo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#5--visi%C3%B3n-global-del-proceso-de-desarrollo)
 6. [Entorno de desarrollo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#6--entorno-de-desarrollo)
-7. [Gestión de incidencias]()
-8. [Gestión del código fuente]()
-9. [Gestión de la construcción e integración continua]()
-10. [Gestión de liberaciones, despliegue y entregas]()
+7. [Gestión de incidencias](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#7--gesti%C3%B3n-de-incidencias)
+8. [Gestión del código fuente](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#8--gesti%C3%B3n-del-c%C3%B3digo-fuente)
+9. [Gestión de la construcción e integración continua](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#9--gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+10. [Gestión de liberaciones, despliegue y entregas](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#10--gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
 11. [Ejercicio de propuesta de cambio](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#11--ejercicio-de-propuesta-de-cambio)
 12. [Conclusiones y trabajo futuro](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#12--conclusiones-y-trabajo-futuro)
 
@@ -131,11 +131,11 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **Issues**: 6 [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos.
+  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
+  * Test: solo contar los test realizados por el equipo nuevos.
+  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
+  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto.
 
 
 ## 3.- Integración con otros equipos
