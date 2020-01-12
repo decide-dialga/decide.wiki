@@ -135,7 +135,7 @@ Desglose por miembro y algunos enlaces que van a ayudar
   - **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=CavernaryBeast)
   - **LoC**: 326++ 97--
   - **Tests:**
-  - **Issues**: 8 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
+  - **Issues**: 13 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
 - **Miembro del equipo:** [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero)
   - **Incremento:** Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales
   - **Horas**: 27 horas (20+0+3+4)
