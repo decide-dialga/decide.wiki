@@ -383,6 +383,8 @@ Los pasos que se deben seguir son los siguientes:
 
 * Una vez se haya acordado con los miembros de equipo la implementación del cambio, se procede a crear un issue, se le asigna dicha issue a quién vaya a desarrollar el cambio, se añaden las etiquetas que correspondan, se añade a un milestone concreto y al tablero de GitHub Projects en la columna To do.
 
+https://i.imgur.com/XOHv5Uk.jpg
+
 * Se crea una rama llamada vis-feature/nombreDeLaFeature y se trabaja sobre dicha rama.
 
 * Cuando se comience a desarrollar la issue por la persona que lo tenga asignado debe mover a la columna In progress de GitHub Projects la tarea en cuestión.
