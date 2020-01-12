@@ -81,7 +81,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
-[Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | 16 | YY | 4 | 8 | Dark mode
+[Guerrero Ramírez, Alberto](https://github.com/albfree) | 41 | 16 | YY | 4 | 8 | Dark mode & cookie
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
@@ -123,7 +123,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
-  * **Horas**: 60 Horas
+  * **Horas**: 50 horas (20+1+14+6)
   * **Commits**: 16 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 240
   * **Tests**:
@@ -135,7 +135,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 27(20+0+3+4)
+  * **Horas**: 27 horas (20+0+3+4)
   * **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
@@ -146,7 +146,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
   * **Incremento:** Exportar los resultados de las votaciones.
-  * **Horas**: 60 Horas
+  * **Horas**: 60 horas
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
   * **LoC**: 240
   * **Tests**:
@@ -169,7 +169,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
     
 * **Miembro del equipo:** [Agustín González, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
-  * **Horas**: 60 Horas
+  * **Horas**: 60 horas
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
   * **Tests**:
