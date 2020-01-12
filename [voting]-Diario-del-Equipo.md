@@ -71,4 +71,15 @@ Acta correspondiente a la quinta reunión del equipo donde se ha comentado las m
 * Asistentes: Carlos Albalat Heredia, Francisco Gómez Aguilera, Antonio Nolé Anguita, Lourdes Prieto Cordero y Fernando Manuel Ruiz Pliego.
 * Acuerdos tomados:
      * Acuerdo 2019-05-01: Se acuerda la fecha de la siguiente reunión para realizar un seguimiento de las funcionalidades repartidas de cara al tercer milestone.
+
+### ACTA 2020-06    
+Acta correspondiente a la sexta reunión del equipo donde se ha realizado un seguimiento de las funcionalidades implementadas y se han repartido los distintos apartados del Documento del Proyecto para su realización.
+* Asistentes: Carlos Albalat Heredia, Antonio Nolé Anguita y Fernando Manuel Ruiz Pliego.
+* Acuerdos tomados:
+     * Acuerdo 2020-06-01: Se acuerda que el miembro Antonio Nolé Anguita será el encargado de realizar los apartados de _Resumen ejecutivo_, _Descripción del sistema_ y _Gestión de las incidencias_.
+     * Acuerdo 2020-06-02: Se acuerda que el miembro Carlos Albalat Heredia será el encargado de realizar los apartados de _Visión global del proceso de desarrollo_, _Gestión de la construcción e integración continua_ y _Ejercicio de propuesta de cambio_.
+     * Acuerdo 2020-06-03: Se acuerda que el miembro Fernando Manuel Ruiz Pliego será el encargado de realizar los apartados de _Gestión del código fuente_, _Gestión de liberaciones, despliegue y entrega_ y _Conclusiones y trabajo futuro_.
+     * Acuerdo 2020-06-04: Se acuerda el cambio de formato del Diario del Equipo para seguir en la misma línea con el Diario de trabajo común del equipo Decide-Dialga.
+     * Acuerdo 2020-06-05: Se acuerda la fecha de la siguiente reunión, previa a la entrega del tercer milestone.
+
      
