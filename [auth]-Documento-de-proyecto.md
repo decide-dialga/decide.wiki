@@ -15,13 +15,6 @@
 | [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | Desarrollador                        | 0           |
 
 
-
-* Toro Ferreira, Francisco Javier : 10
-* Ramirez Villalba, Francisco José : 10
-* Guerrero Suarez, Francisco Ramón : 10
-* Rosado Bornes, Victor : 10
-* Flores Cabra, Raimundo : 10
-
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
 * [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
