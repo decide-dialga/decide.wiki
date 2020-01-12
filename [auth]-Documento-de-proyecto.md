@@ -8,7 +8,7 @@
 ## Miembros del equipo
 | Miembro del equipo                                           | Desempeño                            | Ponderación |
 | ------------------------------------------------------------ | ------------------------------------ | ----------- |
-| [Ramírez Villalba, Fernando](https://github.com/fhera)       | Desarrollador                        | 10          |
+| [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)       | Desarrollador                        | 10          |
 | [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
 | [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 8           |
 | [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 4           |
@@ -51,7 +51,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento 
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- 
-[Ramírez Villalba, Fernando](https://github.com/fhera) | 51 | 09 | +339 | 04 | 06 | Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth. 
+[Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera) | 51 | 09 | +339 | 04 | 06 | Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth. 
 [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 50 | 08 | +161 -250 | 00 | 06 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
 [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 42 | 08 | +180 | 02 | 04 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
 [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 10 | 08      | 40 | 00 | 00 | Implementación de inicio de sesión usando Facebook. 
@@ -74,7 +74,7 @@ De la tabla anterior se han quitado líneas debido a que hay miembros del equipo
 
 Desglose por miembro y algunos enlaces que van a ayudar 
 
-- **Miembro del equipo:** [Ramírez Villalba, Fernando](https://github.com/fhera)
+- **Miembro del equipo:** [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)
   - **Incremento:** Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth.  
   - **Horas**: 52 Horas
   - **Commits**: 12 - [Historial commits](https://github.com/decide-dialga/decide/commits?author=fhera)
