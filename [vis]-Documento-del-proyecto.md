@@ -127,10 +127,10 @@ por ejemplo: _57 Horas (40+4+6+7)_
   * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 240
   * **Tests**:
-    * Test 1 (Tipo): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
-    * Test 2 (Tipo): Mismo procedimiento que en el Test 1 pero aplicado al modo claro.
-    * Test 3 (Tipo): Comprueba que se crea la cookie al activar el modo oscuro (_theme=dark_).
-    * Test 4 (Tipo): Verifica que se actualiza la cookie al desactivar el modo oscuro dándole el valor _light_.
+    * Test 1 (Vista): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
+    * Test 2 (Vista): Mismo procedimiento que en el Test 1 pero aplicado al modo claro.
+    * Test 3 (Vista): Comprueba que se crea la cookie al activar el modo oscuro (_theme=dark_).
+    * Test 4 (Vista): Verifica que se actualiza la cookie al desactivar el modo oscuro dándole el valor _light_.
   * **Issues**: 8 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aalbfree)
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
