@@ -11,7 +11,7 @@
 * [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) 10
 
 ## Enlaces de interés:
-* [Repositorio de código](https://https://github.com/decide-dialga/decide)
+* [Repositorio de código](https://github.com/decide-dialga/decide)
 * [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/)
 * [Diario del equipo](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Diario-del-Equipo)
 
