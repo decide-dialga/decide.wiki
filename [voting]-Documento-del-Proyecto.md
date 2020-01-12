@@ -110,11 +110,15 @@ Los desarrolladores realizarán un commit a su rama `feature` una vez por semana
 Un ejemplo real siguiendo la plantilla de commits sería el siguiente [38a95c9](https://github.com/decide-dialga/decide/commit/38a95c9e7e925e7c26b39e2e98c988cbebb35984):
 ![image](https://user-images.githubusercontent.com/36482719/72211404-11365400-34cb-11ea-9421-a5d0650b68ac.png)
 
-Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un Pull Request a la rama del subsistema del que forma parte, dichos Pull Request deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. Cabe destacar que el encargado de la nueva funcionalidad o mejora, tras hacer merge de su rama `feature `a la rama `voting `, debe comprobar el correcto funcionamiento del código implementado en la última rama. 
+Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un _Pull Request_ a la rama del subsistema del que forma parte, dichos _Pull Requests_ deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. Cabe destacar que el encargado de la nueva funcionalidad o mejora, tras hacer merge de su rama `feature `a la rama `voting `, debe comprobar el correcto funcionamiento del código implementado en la última rama. 
 
 Ejemplo de [pull request](https://github.com/decide-dialga/decide/pull/125) creado desde la rama voting:
 
 ![image](https://user-images.githubusercontent.com/36482719/72211530-3c21a780-34cd-11ea-818e-9bfc13e20f18.png)
+
+El coordinador de la rama `voting` será el encargado de crear los _Pull Requests_ de dicha rama a `develop`, los revisores de estos se irán rotando entre los encargados de las revisiones de los _Pull Requests_ de los subsistemas. Tras el visto bueno, se volverá a crear un último _Pull Requests_ de `develop `a `master` siguiendo la misma línea de revisiones que en `develop`, este último paso se dará tras revisar por parte de los subsistemas el correcto funcionamiento de sus mejoras en la rama `develop`.
+
+Para terminar, tras llevar los cambios a `master`, se eliminarán las ramas `features` para evitar que se almacenen ramas "muertas" en el repositorio.
 
 Se deja una referencia a la gestión del código común a todos los subsistemas que componen el proyecto Decide-Dialga donde podrá encontrar el proceso detallado de las pautas que se deben adoptar para llevar unas buenas prácticas.
 
