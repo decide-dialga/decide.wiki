@@ -57,6 +57,15 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 
+Para la recopilacion de requisitos hemos acudido a la wiki de la asignatura, de manera mas concretatamente en el pliego de condiciones del proyecto. Éste pliego se puede encontrar en el siguiente [link](https://1984.lsi.us.es/wiki-egc/index.php/Pliego_de_condiciones_del_proyecto_19-20).
+
+Para la parte de implementación el entorno de desarrollo usado se explica en el siguiente apartado de este documento. Pero siendo más concisos el framework utilizado ha sido Django para realizar la implementación y las pruebas. En el caso de las pruebas se ha acompañado de las herramientas travis y codacy vistas en esta asignatura.
+
+Para la documentación, se ha hecho uso de la wiki del repositorio decide-dialga.
+
+Para el despliegue y el mantenimiento se ha hecho uso del software Heroku visto también en la asignatura y explicado con mayor certeza más abajo en este mismo documento.
+
+
 
 
 
