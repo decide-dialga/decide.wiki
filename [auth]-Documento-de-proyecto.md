@@ -25,7 +25,7 @@
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
 * [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
-* [Diario del equipo Dialga-Autenticación]([https://github.com/decide-dialga/decide/wiki/%5Bauth%5D-Diario-del-Equipo](https://github.com/decide-dialga/decide/wiki/[auth]-Diario-del-Equipo)) 
+* [Diario del equipo Dialga-Autenticación](https://github.com/decide-dialga/decide/wiki/[auth]-Diario-del-Equipo)
 
 # Apartados del documento
 ## Índice
