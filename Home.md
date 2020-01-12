@@ -20,5 +20,5 @@ La documentación de cada grupo la podrá encontrar en la siguiente lista:
 
 
 ***
-> - **TODO:** Actualizar los enlaces de coordinadores/subsistemas: auth, voting, postp.
+> - **TODO:** Actualizar los enlaces de coordinadores/subsistemas: postp.
 > - **TODO:** hablar de la documentación común
