@@ -6,12 +6,14 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* ### Nombre completo: implicación 
-* Toro Ferreira, Francisco Javier : 5
-* Ramirez Villalba, Francisco José : 10
-* Guerrero Suarez, Francisco Ramón : 8
-* Rosado Bornes, Victor : 5
-* Flores Cabra, Raimundo : 10
+| Miembro del equipo                                           | Desempeño                            | Ponderación |
+| ------------------------------------------------------------ | ------------------------------------ | ----------- |
+| [Ramírez Villalba, Fernando](https://github.com/orgs/decide-dialga/people/fhera)       | Desarrollador                        | 10          |
+| [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
+| [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 8           |
+| [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        | 4           |
+| [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | Desarrollador                        | 0           |
+
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 6
