@@ -79,28 +79,21 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 3| 240 | 6 | 8 | User-friendly interface
+[Ortiz Aguilar, Sergio](https://github.com/serortagu) | 60 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | XX | YY | 4 | 8 | Dark mode
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Ekadasi Del Águila Sánchez, Mikhael](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | 
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
-
+### 2.1.- Evidencias de los indicadores
 * **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 60 Horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
-  * **LoC**: 240 ++  84 --
-  * **Tests**:
-    * Test 1 (Tipo): Descripción del test 
-    * Test 2 (Tipo): Descripción del test 
-    * Test 3 (Tipo): Descripción del test 
-    * Test 4 (Tipo): Descripción del test 
-    * Test 5 (Tipo): Descripción del test 
-    * Test 6 (Tipo): Descripción del test 
-  * **Issues**:
-    * Issue [#18](https://github.com/decide-dialga/decide/issues/18), Issue [#23](https://github.com/decide-dialga/decide/issues/23), Issue [#29](https://github.com/decide-dialga/decide/issues/29), Issue [#35](http), Issue [#40](https://github.com/decide-dialga/decide/issues/40), Issue [#53](https://github.com/decide-dialga/decide/issues/53), Issue [#55](https://github.com/decide-dialga/decide/issues/55), Issue [#68](https://github.com/decide-dialga/decide/issues/68)
+  * **Commits**: 12 - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
+  * **LoC**: 295++  70--
+  * **Tests**: 0
+  * **Issues**: 11 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aserortagu+)
 
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y el uso de cookies para mantenerlo.
