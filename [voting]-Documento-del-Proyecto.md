@@ -58,6 +58,11 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ## 3.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
+
+
+
+
+
 ## 4.- Entorno de desarrollo (800 palabras aproximadamente)
 Los miembros del equipo han optado por usar sistemas operativos basados en GNU/Linux. La mayoría de los miembros han usado _Oracle Virtual Box 5.2.28_ donde se han instalado
 _Ubuntu Server 18.04 LTS_ , uno de los integrantes al usar de manera local una distribución de Linux llamada _Manjaro 18.1.4_ ha optado por realizar los desarrollos en dicho sistema.
