@@ -14,11 +14,11 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 Tanto en el número total de reuniones como en las horas empleadas para ellas están incluidas las que han participado de forma común todos los equipos que conforman Decide-Dialga.
-* Total de reuniones: 8
+* Total de reuniones: 11
 * Total de reuniones presenciales: 4
-* Total de reuniones virtuales: 4
+* Total de reuniones virtuales: 7
 * Total de tiempo empleado en reuniones presenciales: 1.7 horas
-* Total de tiempo empleado en reuniones virtuales: 7.7 horas
+* Total de tiempo empleado en reuniones virtuales: 9.7 horas
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2019-10-20
