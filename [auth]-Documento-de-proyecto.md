@@ -46,8 +46,11 @@
 Para que este apartado sea lo más explicativo posible, vamos a resumir lo hecho durante todo el proyecto en varios puntos:
 1. Consolidación del equipo: Para empezar, lo primero que hicimos fue dedicar tiempo a conocernos entre nosotros. Sabemos que es mucho más fácil trabajar con alguien que conoces que con un desconocido. Por tanto ese fue nuestro primer paso durante el desarrollo del proyecto.
 
-2. Creación de la organización y del repositorio de código:
+2. Creación de la organización y del repositorio de código: Después, ya que la asignatura le da importancia a la cooperación entre los distintos equipos de un mismo proyecto, nos pusimos en contacto con los demás equipos para ver si querrían cooperar con nosotros. Así fue. Tras esto creamos una organización para todo Decide-Dialga y un mismo repositorio para todos los equipos de trabajo.
 
+3. Comienza el desarrollo: Una vez que todo el tema organizativo y los entornos de desarrollo estaban a punto, nos pusimos manos a la obra. Primero definimos que debía hacer cada equipo y más concretamente cada desarrollador. Una vez que las tareas estuvieron definidas, cada desarrollador se puso manos a la obra. Tambiñen se dejan claras unas pautas, que podemos ver en la Wiki. Algunas pautas son como debemos manejar el código fuente, la gestión de incidencias o como se desplegará el proyecto tras su finalización.
+
+4. Finaliza el desarrollo: Tras la finalización del desarrollo, los coordinadores son los encargados de hacer que todo se acople correctamente y que no haya conflictos entre los trabajos de los diferentes equipos. Una vez se aseguran de esto, se ocupan de desplegar el proyecto y de ultimar los detalles que queden por terminar.
 
 ## 2.- Indicadores del proyecto
 
