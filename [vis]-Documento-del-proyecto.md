@@ -84,7 +84,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 60 | 16 | YY | 4 | 8 | Dark mode
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
-[Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | HH | XX | YY | ZZ | II | Colorblind mode
+[Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 28 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
