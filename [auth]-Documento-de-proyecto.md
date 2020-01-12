@@ -6,6 +6,16 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
+| Miembro del equipo                                           | Desempeño                            | Ponderación |
+| ------------------------------------------------------------ | ------------------------------------ | ----------- |
+| [Ramírez Villalba, Fernando](https://github.com/fhera)       | Desarrollador                        | 10          |
+| [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | Desarrollador, revisor y coordinador | 10          |
+| [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | Desarrollador                        | 8           |
+| [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | Desarrollador                        |             |
+| [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | Desarrollador                        | 0           |
+
+
+
 * Toro Ferreira, Francisco Javier : 10
 * Ramirez Villalba, Francisco José : 10
 * Guerrero Suarez, Francisco Ramón : 10
@@ -14,10 +24,8 @@
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
-* [Sistema desplegado](https://loquesea.com.es) 
-* [Diario del equipo Dialga-Autenticación](https://github.com/decide-dialga/decide/wiki/%5Bauth%5D-Diario-del-Equipo) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
+* [Diario del equipo Dialga-Autenticación]([https://github.com/decide-dialga/decide/wiki/%5Bauth%5D-Diario-del-Equipo](https://github.com/decide-dialga/decide/wiki/[auth]-Diario-del-Equipo)) 
 
 # Apartados del documento
 ## Índice
@@ -41,33 +49,93 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento 
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- 
+[Ramírez Villalba, Fernando](https://github.com/fhera) | 51 | 09 | +339 | 04 | 06 | Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth. 
+[Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast) | 50 | 08 | +161 -250 | 00 | 06 | Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login. 
+[Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero) | 42 | 08 | +180 | 02 | 04 | Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales 
+[Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro) | 10 | 08      | 40 | 00 | 00 | Implementación de inicio de sesión usando Facebook. 
+[Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+### 2.1.- Evidencias de los indicadores
+
+A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
+
+#### 2.1.1.- Cálculo de LoC
+
+Para el cálculo del LoC podemos presentar la siguiente evidencia gracias a comando `git-fame`
+
+![image-20200112225737388](/home/fhera/.config/Typora/typora-user-images/image-20200112225737388.png)
+
+De la tabla anterior se han quitado líneas debido a que hay miembros del equipo que se le han atribuido más líneas de código por haber añadido librerías de terceros, entre otros..., para que el número de líneas de código solo sean aquellas líneas válidas para este indicador.
+
+#### 2.1.2.- Cálculo por miembro
+
+Desglose por miembro y algunos enlaces que van a ayudar 
+
+- **Miembro del equipo:** [Ramírez Villalba, Fernando](https://github.com/fhera)
+  - **Incremento:** Crear el template base para la ruta por defecto, Nueva interfaz de login para adaptarla a la librería allauth, Integración de nuestro login con el módulo de booth.  
+  - **Horas**: 52 Horas
+  - **Commits**: 12 - [Historial commits](https://github.com/decide-dialga/decide/commits?author=fhera)
+  - **LoC**: +339
+  - **Tests**: 04
+  - **Issues**: 06 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afhera+)
+- **Miembro del equipo:** [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast)
+  - **Incremento:** Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login.
+  - **Horas**: 41 horas (23+1+11+6)
+  - **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  - **LoC**: 326++ 97--
+  - **Tests:**
+  - **Issues**: 8 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
+- **Miembro del equipo:** [Guerrero Suarez, Francisco Ramón](https://github.com/orgs/decide-dialga/people/fraguerrero)
+  - **Incremento:** Ampliación del modelo de User de Auth de Django para soportar emails usados para autenticación con redes sociales,  Adaptación del formulario de registro para incluir emails de redes sociales
+  - **Horas**: 27 horas (20+0+3+4)
+  - **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=fraguerrero)
+  - **LoC**: +180
+  - **Tests:** 02
+  - **Issues: **04 [Historial de issues](https://github.com/decide-dialga/decide/issues?utf8=✓&q=is%3Aissue+assignee%3Afraguerrero+)
+- **Miembro del equipo:** [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro)  
+  - **Incremento:** Implementación de inicio de sesión usando Facebook.  
+  - **Horas**: 60 horas
+  - **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
+  - **LoC**: 240
+  - **Tests:** 00
+  - **Issues:** Resueltas 00, Asignadas 02 - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3AJaviToro)
+- **Miembro del equipo:** [Rosado Bornes, Victor](https://github.com/orgs/decide-dialga/people/SiiNerGia)
+  - **Incremento:** –
+  - **Horas**: –
+  - **Commits**: –
+  - **LoC**:  –
+  - **Tests**: –
+  - **Issues**: 03?? - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ASiiNerGia)
+
+
 
 ## 3.- Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+
+Se ha decidido integrarnos conjuntamente con todos los equipos que conforman Decide-Dialga.
+
+La integración entre los equipos se ha hecho mediante un repositorio común [enlace al repositorio](https://github.com/decide-dialga/decide). Esta integración se ha hecho posible gracias a los coordinadores de cada grupo que han tenido reuniones periódicas para establecer y coordinar correctamente el repositorio.
+
+Dentro del repositorio cada equipo tiene su rama, cada miembro de los equipos tiene su propia rama para sus *feature*, se estableció semanalmente el *merge* hacia *develop* y a *master*. La gestión de está integración se encuentra definida paso a paso en el documento de [Gestión de la construcción e integración continua](https://github.com/decide-dialga/decide/wiki/Gestión-de-la-construcción-e-integración-continua).
+
+Dentro del repositorio se encuentran:
+
+- [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth) - [Flores Cabra, Raimundo](https://github.com/cavernaryBeast) (coordinador)
+- [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer) - [Ortiz Aguilar, Sergio](https://github.com/serortagu) (coordinador)
+- [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting) - [Nolé Anguita, Antonio](https://github.com/antnolang) (coordinador)
 
 ## 4.- Descripción del sistema (1.500 palabras aproximadamente)
+
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 ## 6.- Entorno de desarrollo (800 palabras aproximadamente)
+
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ## 7.- Gestión de incidencias (1.500 palabras aproximadamente)
