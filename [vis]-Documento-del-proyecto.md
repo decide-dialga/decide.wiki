@@ -123,7 +123,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
-  * **Horas**: 41 horas (23+1+11+6)
+  * **Horas**: 57 horas (23+17+11+6)
   * **Commits**: 17 [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 326++ 97--
   * **Tests**:
@@ -135,7 +135,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 29 horas (20+2+3+4)
+  * **Horas**: 44 horas (20+17+3+4)
   * **Commits**: 8 [Acceder a historial de commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
@@ -160,7 +160,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   
 * **Miembro del equipo:** [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 30 (19+4+2+5) Horas
+  * **Horas**: 43 (19+17+2+5) Horas
   * **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
   * **LoC**: 308++ 46--
   * **Tests**: 0
@@ -190,7 +190,7 @@ Dentro del repositorio cada equipo tiene su rama, cada miembro de los equipos ti
 
 Dentro del repositorio se encuentran:
 * [decide-dialga-auth](https://github.com/orgs/decide-dialga/teams/decide-dialga-auth) - [Flores Cabra, Raimundo](https://github.com/cavernaryBeast) (coordinador)
-* [decide-dialga-postproc](https://github.com/orgs/decide-dialga/teams/decide-dialga-postproc) - [Apellidos, Nombre](https://github.com/user) (coordinador) :  Recibimos los datos de este equipo. 
+* decide-dialga-postproc - Perez , Ivan :  Recibimos los datos de este equipo. 
 * [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer) - [Ortiz Aguilar, Sergio](https://github.com/serortagu) (coordinador)
 * [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting) - [Nolé Anguita, Antonio](https://github.com/antnolang) (coordinador) 
 
