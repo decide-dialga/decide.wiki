@@ -22,10 +22,9 @@
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-10-14
-
+Acta de la reunión convocada el 14/10/2019 para discutir temas sobre la estructura del equipo y del uso de las herramientas para el desarrollo del proyecto, así como para la redacción del Acta Fundacional.
 
 * Asistentes: Mikhael del Águila Sánchez, Sergio Garrido Domínguez, Pedro Agustín González Valiñas, Alberto Guerrero Ramírez, Sergio Ortiz Aguilar, Carlos Ruiz Briones
-Acta de la reunión convocada el 14/10/2019 para discutir temas sobre la estructura del equipo y del uso de las herramientas para el desarrollo del proyecto, así como para la redacción del Acta Fundacional.
 * Acuerdos tomados:
   * Acuerdo 2019-10-14-A1: Se acuerda la elección de Sergio Ortiz Aguilar como coordinador del grupo
   * Acuerdo 2019-10-18-A2: Se acuerda el uso de canales de Telegram para comunicarnos sobre temas de desarrollo, noticias del equipo o de la asignatura, y un canal off-topic para otros asuntos, así como Discord o Google Hangouts para las reuniones virtuales.
