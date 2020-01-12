@@ -217,7 +217,7 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 ## 6.- Entorno de desarrollo _[EN REVISIÓN]_
 
-Los seis miembros del equipo Decide-Dialga-Visualización tenemos la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
+Los seis miembros del equipo Decide-Dialga-Visualización usan la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
 
 La configuración del entorno de desarrollo que se utiliza para todos los integrantes es Windows 10 como sistema operativo host, Oracle VitualBox en su versión 6.0 como software de virtualización ejecutándose en Windows 10 y Ubuntu Server en su versión 18.04.03 LTS ejecutándose en VirtualVox.
 
