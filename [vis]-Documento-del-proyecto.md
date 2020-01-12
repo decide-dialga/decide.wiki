@@ -215,6 +215,65 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
+Cuando un componente del equipo, o el equipo en sí, decide realizar un cambio, debe plantear si ese cambio tiene alguna repercusión en alguno de los otros grupos con los que se ha integrado. 
+En el caso de que eso ocurra, el equipo debe seguir los siguientes pasos para proponerlo y que se acepte o rechace.
+Como ejemplo de cambio, tendríamos el caso de “Querer agrupar la votación por partidos, contabilizando los votos por partido y no por persona”.
+Esto provoca un cambio al módulo de votación, al de postprocesado y al de visualización, pues estos dos últimos puede que tengan que modificar algo de su código para adaptarse a esta nueva funcionalidad.
+Una vez analizado el impacto y el tiempo disponible para reflejar dicho cambio, se crea una incidencia (issue a partir de ahora) en el repositorio de Github explicando de forma detallada toda la modificación, con ciertos mock ups que expliquen el cambio de forma visual y aporte información que, de forma escrita, pueda ser más largo (porque, el objetivo de la issue es añadir una explicación concisa que ayude a comprender el porqué de dicha issue, y si se aportan imágenes, dicha explicación puede quedar más clara y se pueda decidir con mayor rapidez).
+En dicha issue, se añade una etiqueta de alcance, otra de prioridad (que será High, Normal, Low), otra del equipo que lo ha propuesto (en este caso, sería voting), se indica el proyecto (esto es útil para el caso donde en ese repositorio se estén desarrollando varios proyectos) y una última indicando a qué hito (o milestone) pertenece esa issue.
+Una vez planteada esa issue, se informa a los equipos a los que afectan esta issue para que la revisen y decidan si aceptan o rechazan dicha issue. En el caso de que se acepte, la issue recibirá otra tarjeta que será la tarjeta de accepted, o rejected en caso contrario.
+
+<img src="https://i.imgur.com/ZnI78Af.png" />
+
+Una vez aceptada dicha issue, los equipos afectados crean una rama por cada uno, que extiende de la rama padre de ese módulo (voting, postprocesado o visualización) siguiendo el patrón de la creación de ramas expuesta en la wiki, ya sea mediante la consola bash de Git o empleando una aplicación de escritorio, como es GitHub Desktop o GitKraken.
+
+En esta imagen vemos cómo se puede crear una rama con el Bash de Git.
+
+<img src="https://i.imgur.com/2iSDrMv.png" />
+
+
+En esta, desde GitKraken.
+<img src="https://i.imgur.com/LqDlgOY.png" />
+
+
+Y esta, desde GitHub Desktop.
+
+<img src="https://imgur.com/tM8LiwD.png" />
+
+
+
+Un patrón aceptable sería crear una rama desde la rama voting que fuera voting-feature/agrupacionVotos, donde se trabajará en la nueva issue aceptada.
+Una vez creada esa rama, el equipo ya puede dedicarse a trabajar.
+Dentro de esa rama, se debe realizar las modificaciones necesarias para satisfacer esa funcionalidad de forma correcta. Las modificaciones pueden incluir modificaciones en el modelo, en las vistas y en el controlador e incluso en los tests.
+Además de modificar los tests previos, se deben añadir nuevos tests, tanto positivos como negativos para comprobar al 100% que dicha funcionalidad creada no tiene ningún error y no presente ningún tipo de problema. Dichos tests positivos deben comprobar funcionalidades correctas y con resultados esperados, mientras que los tests negativos deben comprobar funcionalidades correctas, pero con ciertos datos no válidos provocando un comportamiento esperado para estos casos excepciones tratadas y dando avisos al usuario de que no puede realizar dicha acción.
+Tras realizar dichas correcciones o modificaciones, se debe comprobar que no existe ningún problema, se procede a subir el código a github mediante la interfaz bash de git o empleando una aplicación visual de git (del mismo modo que se crea la rama, con las mismas aplicaciones se pueden crear pull requests).
+El commit debe seguir una serie de patrones, como son indicar qué tipo de commit se refiere entre corchetes (test, feature, fix, refactor, style o docs), a qué equipo pertenece (siguiendo el ejemplo previo, sería el de voting), junto a un título descriptivo que sea, además, breve y conciso. Junto a esto, puede ir el campo de descripción y pie (ambos opcionales) para explicarlo más a fondo y para indicar qué issue cierra ese commit.
+
+Tras realizar el commit, se realiza un pull request (que deben tener las mismas tarjetas explicadas en el caso de la creación de la issue) desde la rama creada (voting-feature/agrupacionVotos) a la rama padre (que será voting). Dicho pull request deberá pasar una serie de tests en la plataforma Travis para poder ser aceptado por el revisor asignado a ese pull request.
+
+De nuevo, aquí podemos ver un pull request desde la aplicación GitKraken.
+
+<img src="https://imgur.com/1zb27iB.png"/>
+
+<img src="https://imgur.com/vytq5tR.png" />
+
+
+Lo mismo, desde GitHub Desktop.
+
+<img src="https://imgur.com/zgJyUTY.png" />
+
+
+Y, por último, desde GitHub Page.
+
+<img src="https://imgur.com/TBoEBgz.png" />
+
+Si el pull request falla alguno de los tests, el pull queda pausado hasta que se realicen las modificaciones necesarias para aprobar los tests. Una vez pasados todos los tests, el asignado (o los asignados) aceptará el pull request y se añadirán los cambios a la rama padre. Una vez aceptada, se debe cerrar la issue creada En GitHub para resolver este cambio y eliminar también dicha rama creada.
+
+Aquí vemos un ejemplo de un pull request con los tests ejecutados de forma acertada.
+
+<img src="https://imgur.com/ojHBa1f.png" />
+
+
 ## 6.- Entorno de desarrollo
 
 Los seis miembros del equipo Decide-Dialga-Visualización usan la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
