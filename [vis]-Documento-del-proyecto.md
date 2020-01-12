@@ -43,8 +43,8 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 ## Miembros del equipo
 Foto | Nombre | Cargo(s) | Ponderación
 :-------------: | ------------- | ------------- | :-------------: |
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | Desarrollador | 10
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | Desarrollador | 10
+<img src="https://i.imgur.com/hyvS5pP.png" width="75px" height="auto"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | Desarrollador | 10
+<img src="https://i.imgur.com/hfKRzLQ.png" width="75px" height="auto"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | Desarrollador | 10
 <img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | Revisor y desarrollador| 10
 <img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="auto"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | Desarrollador | 10
 <img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="auto"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | Coordinador, revisor y desarrollador| 10
