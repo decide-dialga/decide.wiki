@@ -204,7 +204,7 @@ Dentro del repositorio se encuentran:
 
 
 
-## 4.- Descripción del sistema (1.500 palabras aproximadamente)
+## 4.- Descripción del sistema
 El proyecto Decide-Dialga es una aplicación de sistema de voto que responde a la necesidad de la toma de decisiones. Dicha aplicación está basada en el framework de Django. El proyecto está subdividido en distintos módulos independientes (ya que cada módulo no depende de un lenguaje especifico y esto facilita las tareas) que están conectados entre sí mediante una API.
 En el siguiente esquema se puede ver los módulos que componen Decide.
 
