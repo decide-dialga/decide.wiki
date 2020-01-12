@@ -43,7 +43,7 @@ para la visualización de las gráficas, distintos tipos de gráficos, un interf
 bastante intuitiva para el usuario. 
 
 Hemos seguido unas pautas comunes para todos los equipos en cuanto a la gestión de 
-incidencias, la gestión de código, la gestión de integración y el despliegue continuo 
+incidencias, la gestión de código, la gestión de integración y el despliegue continuo. 
 
 ## 2.- Indicadores del proyecto
 
@@ -55,7 +55,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 32 | 2 | 100++ 21-- | 0 | 2 | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 43 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | 7 | 600++  94-- | 0 | 6 | Social share data & travis configuration
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
+**TOTAL** | 295  | 59 | 1846++ 347-- | 6 | 36 | Descripción breve
 ### 2.1.- Evidencias de los indicadores
 A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
 
