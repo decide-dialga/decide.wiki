@@ -66,7 +66,40 @@ A continuación se muestran enlaces de las evidencias de estos indicadores o la 
 
 Para el cálculo del LoC podemos presentar la siguiente evidencia gracias a comando `git-fame`
 
-![image-20200112225737388](/home/fhera/.config/Typora/typora-user-images/image-20200112225737388.png)
+```
+git-fame
+Blame: 100%|#########################################################################################| 1863/1863 [00:26<00:00, 71.64file/s]
+Total commits: 130
+Total ctimes: 1881
+Total files: 1854
+Total loc: 153614
+| Author           |   loc |   coms |   fils |  distribution   |
+|:-----------------|------:|-------:|-------:|:----------------|
+| Raimundo         | 71602 |     11 |   1651 | 46.6/ 8.5/89.1  |
+| Fernando         | 58855 |     26 |     22 | 38.3/20.0/ 1.2  |
+| Sergio           | 16158 |     18 |      3 | 10.5/13.8/ 0.2  |
+| fernando         |  6738 |      1 |    141 | 4.4/ 0.8/ 7.6   |
+| fraguesua        |    94 |      8 |     12 | 0.1/ 6.2/ 0.6   |
+| antnolang        |    47 |      7 |      6 | 0.0/ 5.4/ 0.3   |
+| Alberto Guerrero |    35 |      4 |      1 | 0.0/ 3.1/ 0.1   |
+| cramersito       |    30 |     10 |      7 | 0.0/ 7.7/ 0.4   |
+| carletes         |    30 |      3 |      4 | 0.0/ 2.3/ 0.2   |
+| Pedro Gonzalez   |    14 |      1 |      1 | 0.0/ 0.8/ 0.1   |
+| Sergio Ortiz     |     4 |      2 |      1 | 0.0/ 1.5/ 0.1   |
+| Fernando Ruiz    |     3 |      4 |      1 | 0.0/ 3.1/ 0.1   |
+| pedroswe         |     1 |      6 |      1 | 0.0/ 4.6/ 0.1   |
+| SiiNerGia        |     1 |      1 |      1 | 0.0/ 0.8/ 0.1   |
+| Antonio Nol?     |     1 |     14 |      1 | 0.0/10.8/ 0.1   |
+| raimundo         |     1 |      1 |      1 | 0.0/ 0.8/ 0.1   |
+| Francisco Javier |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
+| Javier Garcia    |     0 |      2 |      0 | 0.0/ 1.5/ 0.0   |
+| Supremmaer       |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
+| ferruipli        |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
+| fraguerrero      |     0 |      2 |      0 | 0.0/ 1.5/ 0.0   |
+| ivaperpin        |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
+| pabpazjim        |     0 |      1 |      0 | 0.0/ 0.8/ 0.0   |
+| supremmaer       |     0 |      4 |      0 | 0.0/ 3.1/ 0.0   |
+```
 
 De la tabla anterior se han quitado líneas debido a que hay miembros del equipo que se le han atribuido más líneas de código por haber añadido librerías de terceros, entre otros..., para que el número de líneas de código solo sean aquellas líneas válidas para este indicador.
 
@@ -84,7 +117,7 @@ Desglose por miembro y algunos enlaces que van a ayudar
 - **Miembro del equipo:** [Flores Cabra, Raimundo](https://github.com/orgs/decide-dialga/people/CavernaryBeast)
   - **Incremento:** Implementación del backend y de una interfaz de login y signup básica, Integración de GitHub con nuestro login.
   - **Horas**: 41 horas (23+1+11+6)
-  - **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  - **Commits**: 17 [Historial commits](https://github.com/decide-dialga/decide/commits?author=CavernaryBeast)
   - **LoC**: 326++ 97--
   - **Tests:**
   - **Issues**: 8 - [Issues resueltas](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3ACavernaryBeast)
@@ -98,7 +131,7 @@ Desglose por miembro y algunos enlaces que van a ayudar
 - **Miembro del equipo:** [Toro Ferreira, Francisco Javier](https://github.com/orgs/decide-dialga/people/JaviToro)  
   - **Incremento:** Implementación de inicio de sesión usando Facebook.  
   - **Horas**: 60 horas
-  - **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
+  - **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=JaviToro)
   - **LoC**: 240
   - **Tests:** 00
   - **Issues:** Resueltas 00, Asignadas 02 - [Historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3AJaviToro)
