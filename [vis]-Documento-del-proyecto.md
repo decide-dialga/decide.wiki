@@ -62,7 +62,7 @@ Foto | Nombre | Cargo(s) | Ponderación
 2. [Indicadores del proyecto](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#2--indicadores-del-proyecto)
 3. [Integración con otros equipos](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#3--integraci%C3%B3n-con-otros-equipos)
 4. [Descripción del sistema](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#4--descripci%C3%B3n-del-sistema)
-5. [Visión global del proceso de desarrollo]()
+5. [Visión global del proceso de desarrollo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#5--visi%C3%B3n-global-del-proceso-de-desarrollo)
 6. [Entorno de desarrollo](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#6--entorno-de-desarrollo)
 7. [Gestión de incidencias]()
 8. [Gestión del código fuente]()
@@ -71,12 +71,10 @@ Foto | Nombre | Cargo(s) | Ponderación
 11. [Ejercicio de propuesta de cambio](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#11--ejercicio-de-propuesta-de-cambio)
 12. [Conclusiones y trabajo futuro](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#12--conclusiones-y-trabajo-futuro)
 
-## 1.- Resumen ejecutivo (800 palabras aproximadamente)
+## 1.- Resumen ejecutivo
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ## 2.- Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
@@ -85,7 +83,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 44 | 8 | 217++ 19-- | 2 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 32 | 2 | 100++ 21-- | 0 | 2 | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 43 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
-[González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | XX | YY | ZZ | II | Social share data & travis configuration
+[González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | 7 | YY | 0 | 6 | Social share data & travis configuration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
 A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
@@ -162,10 +160,10 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
   * **Horas**: 60 horas
-  * **Commits**: 7 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
+  * **Commits**: XX [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
   * **Tests**: 0
-  * **Issues**:6 [Historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
+  * **Issues**: 6 [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -352,7 +350,7 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 |---------|-----------|------------|
 |[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://git-scm.com/)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://www.gitkraken.com/)|[<img src="https://i.imgur.com/cFGn037.png" width="100">](https://www.sourcetreeapp.com/)|
 
-## 7.- Gestión de incidencias [COMÚN] (1.500 palabras aproximadamente)
+## 7.- Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -366,12 +364,12 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
-## 8.- Gestión del código fuente [COMÚN] (1.500 palabras aproximadamente)
+## 8.- Gestión del código fuente
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
-## 9.- Gestión de la construcción e integración continua [COMÚN] (1.500 palabras aproximadamente)
+## 9.- Gestión de la construcción e integración continua
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
