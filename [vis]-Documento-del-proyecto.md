@@ -251,6 +251,28 @@ Por último, una vez se tenga todo configurado hay que tener en cuenta que antes
 
 En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro de la carpeta compartida, hay que ubicarse en la carpeta donde se encuentra el entorno virtual de Python y dentro de la carpeta _bin_ ejecutar el comando `source ./activate`. Una vez ejecutado, el entorno virtual estará activado y solo quedaría ejecutar el comando `python ./manage.py runserver 0.0.0.0:PUERTO` en la carpeta _decide_ del repositorio clonado (reemplazar PUERTO por un puerto en concreto, por ejemplo, el 8000 o el 8080). Ahora, simplemente hay que abrir en un navegador del host la ruta localhost:PUERTO y se podrán probar los cambios realizados en el código recargando la página.
 
+# IDE
+| VScode |
+|--------|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
+
+# Tools and Technologies
+
+| VirtualBox | Vagrant | Homestead | Composer | Laravel | 
+|------------|---------|-----------|----------|---------|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-virtualbox)|[<img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Vagrant.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vagrant)|[<img src="https://miro.medium.com/max/3190/1*61o2IKWETBQZFUYY96VTKA.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-homestead)|[<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Logo-composer-transparent.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-composer)|[<img src="https://github.com/laravel/art/blob/master/laravel-logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-laravel)|
+
+# Version control clients
+
+| GitBash | GitKraken |
+|---------|-----------|
+|[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-git-)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-gitkraken)|
+
+## Installing VSCode <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="50" height="50">
+
+[Installation instructions for every host](https://code.visualstudio.com/docs/setup/setup-overview)
+To install VSCode in W10 use this [link](https://code.visualstudio.com/docs/?dv=win64user)
+
 ## 7.- Gestión de incidencias [COMÚN] (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
