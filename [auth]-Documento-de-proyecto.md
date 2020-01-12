@@ -43,7 +43,11 @@
 12. [Conclusiones y trabajo futuro](http)
 
 ## 1.- Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+Para que este apartado sea lo más explicativo posible, vamos a resumir lo hecho durante todo el proyecto en varios puntos:
+1. Consolidación del equipo: Para empezar, lo primero que hicimos fue dedicar tiempo a conocernos entre nosotros. Sabemos que es mucho más fácil trabajar con alguien que conoces que con un desconocido. Por tanto ese fue nuestro primer paso durante el desarrollo del proyecto.
+
+2. Creación de la organización y del repositorio de código:
+
 
 ## 2.- Indicadores del proyecto
 
@@ -179,37 +183,21 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-## 7.- Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+## 7.- Gestión de incidencias 
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+### [Gestión de incidencias](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-incidencias)
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+## 8.- Gestión del código fuente 
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+### [Gestión del código](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+## 9.- Gestión de la construcción e integración continua 
 
-## 8.- Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+### [Gestión de la construcción e integración continua](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 
-## 9.- Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+## 10.- Gestión de liberaciones, despliegue y entregas 
 
-## 10.- Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+### [Gestión de liberaciones, despliegue y entregas](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-liberaciones,-despliegue-y-entregas)
 
 ## 11.- Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
