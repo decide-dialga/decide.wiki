@@ -225,7 +225,7 @@ Para tener un acceso más controlado a la consola, se utiliza el cliente SSH Put
 
 En cuanto a la forma de editar el código fuente y visualizar los cambios realizados en Decide, se ha decidido crear una carpeta compartida entre el sistema operativo host y Ubuntu Server. Esto permite clonar el repositorio de Decide dentro de dicha carpeta y poder editarla desde el sistema operativo host haciendo uso del editor de código o IDE que cada miembro del equipo desarrollo prefiera, al no depender de Ubuntu para ello. Cinco miembros del equipo usan Visual Studio Code para la edición de código y el restante utiliza WebStorm. Para visualizar los cambios que se van haciendo sobre el código se puede utilizar cualquier navegador web en el sistema host, accediendo a una ruta que se explicará con más detalles a continuación.
 
-Para la gestión del repositorio mediante el sistema de control de versiones Git se utilizan herramientas gráficas de control y seguimiento como GitKraken y Sourcetree.
+Para la gestión del repositorio mediante el sistema de control de versiones Git se utilizan herramientas gráficas de control y seguimiento como GitKraken y Sourcetree o, en su defecto, la terminal integrada de Git (Git Bash).
 
 A continuación, se procede a enumerar los pasos a seguir para tener el entorno de desarrollo completamente funcional:
 
