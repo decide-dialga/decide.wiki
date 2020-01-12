@@ -1,1 +1,1 @@
-Se recomienda abrir los enlaces pulsando `Ctrl + click` para que se abran en una pestaña nueva.
+> Se recomienda abrir los enlaces pulsando `Ctrl + click` para que se abran en una pestaña nueva.
