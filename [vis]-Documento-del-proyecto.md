@@ -391,9 +391,9 @@ Los pasos que se deben seguir son los siguientes:
 
 ![](https://i.imgur.com/E5KfR7e.jpg)
 
-* Cuando se haya realizado el cambio, se debe comprobar que funciona correctamente desplegando la aplicación en el entorno virtual de Python y probándolos, como se explica en el apartado **Entorno de desarrollo**.
+* Cuando se haya realizado el cambio, se debe comprobar que funciona correctamente desplegando la aplicación en el entorno virtual de Python y probándolo, como se explica en el apartado **Entorno de desarrollo**.
 
-* Una vez se haya comprobado el buen funcionamiento del cambio, se realiza el commit y en la descripción del commit se pone Closes #IDNumber (en IDNumber la id de la issue creada en el primer paso)
+* Una vez se haya comprobado el buen funcionamiento del cambio, se realiza el commit y en la descripción del commit se pone Closes #IDNumber (en IDNumber la id de la issue creada en el primer paso).
 
 ![](https://i.imgur.com/3xMrp2X.jpg)
 
