@@ -254,7 +254,7 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 # IDE
 | VScode | WebStorm |
 |--------|----------|
-|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|[<img src="https://imgur.com/a/KEdFQSF" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|[<img src="https://imgur.com/pH3en1Q" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
 
 # Tools and Technologies
 
