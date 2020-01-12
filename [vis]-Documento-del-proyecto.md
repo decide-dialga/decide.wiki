@@ -258,9 +258,9 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 
 # Tools and Technologies
 
-| VirtualBox | Ubuntu Server | PuTTY | Composer | Laravel | 
-|------------|---------------|-------|----------|---------|
-|[<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-virtualbox)|[<img src="https://i.imgur.com/OLYzzXu.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vagrant)|[<img src="https://i.imgur.com/MT9T5HP.jpg" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-homestead)|[<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Logo-composer-transparent.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-composer)|[<img src="https://github.com/laravel/art/blob/master/laravel-logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-laravel)|
+| VirtualBox | Ubuntu Server | PuTTY |
+|------------|---------------|-------|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-virtualbox)|[<img src="https://i.imgur.com/OLYzzXu.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vagrant)|[<img src="https://i.imgur.com/MT9T5HP.jpg" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-homestead)|
 
 # Version control clients
 
