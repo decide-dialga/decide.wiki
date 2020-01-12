@@ -72,12 +72,20 @@ En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que
 ## 8.- Gestión del código fuente (1.500 palabras aproximadamente)
 En todo proyecto de desarrollo informático existen diversas técnicas de gestión del código fuente que nos permite realizar un control y gestión de las distintas versiones que han tenido los ficheros existentes.
 
-Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho flujo establece que debe haber dos ramas principales: `master `y `develop`.
-* Master: Contiene una versión estable del proyecto preparado para su puesta en producción.
-* Develop: Contiene una versión del código que debe ser comprobada antes de su puesta en producción. 
+La gestión del código fuente es igual para todos los subsistemas que componen el proyecto Decide-Dialga ya que es un apartado que ha sido coordinado y que se le ha puesto especial enfasis para su correcto desarrollo por su nivel de importancia. 
 
-Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto (`auth`, `postproc`, `vis `y `voting`), estas ramas contendran una versión estable de cada una de las nuevas funcionalidades desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
+A continuación se va a realizar una explicación de cómo se ha llevado a cabo este apartado dentro del subsistema votación:
+
+Para este proceso, se ha seguido con el habitual flujo de trabajo de Git. Dicho flujo establece que debe haber dos ramas principales: `master `y `develop`.
+* Master: Contiene una versión estable del proyecto preparado para su puesta en producción. Nadie puede realizar ningún commit hacia dicha rama, sólo se podrá crear _Pull Requests_ para su posterior revisión.
+* Develop: Contiene una versión del código que debe ser comprobada antes de su puesta en producción. Al igual que ocurre con la rama `master`, ningún miembro del equipo podrá realizar un commit, sólo _Pull Requests_.
+
+Una vez tenemos estas dos ramas principales del proyecto, se crea un rama por cada subsistema del proyecto, en nuestro caso hemos creado un rama llamada `voting` que contendrá una versión estable de cada una de las nuevas funcionalidades o mejoras desarrolladas. A su vez por cada nueva funcionalidad o mejora que se quiera realizar sobre el código existente, se va a crear una rama que debe seguir el siguiente patrón: 
 > [subsistema]-feature/[nombre de la funcionalidad/mejora]
+
+Un ejemplo de rama de mejora para el subsistema voting sería:
+
+> voting-feature/senate_candidates_input
 
 Los desarrolladores realizarán un commit a su rama `feature` una vez por semana mínimo desde que empiezan a desarrollar dicha funcionalidad. Los commits deben seguir el siguiente patrón (ejemplo para nuestro subsistema):
 
@@ -88,10 +96,21 @@ Los desarrolladores realizarán un commit a su rama `feature` una vez por semana
 # Línea en blanco
 <Pie>
 ```
+- **Tipo:** Los valores permitidos serán:
+  - **feat:** Nuevas funcionalidades.
+  - **fix:** Reparaciones de bugs.
+  - **docs:** Cambios en documentación.
+  - **style:** Formateo, falta de `;` por ejemplo, pero sin cambios en el código.
+  - **refactor:** Refactorización del código.
+  - **test:** Nuevos tests, refactorizar los existentes. Sin cambios en el código de producción.
+- **Titulo:** Breve y conciso. Expresa la idea general en una línea. Preferencia por participios, infinitivos y sustantivos.
+- **Descripción:** *Campo opcional.* Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados.
+- **Pie:** *Campo opcional.* Indicar las incidencias que se cierran usando el prefijo ***Closes*** y el número de la incidencia precedido por la *#*. Como ejemplo `Closes #431`. Si hay más de una `Closes #231, #132`.
+
 Un ejemplo real siguiendo la plantilla de commits sería el siguiente [38a95c9](https://github.com/decide-dialga/decide/commit/38a95c9e7e925e7c26b39e2e98c988cbebb35984):
 ![image](https://user-images.githubusercontent.com/36482719/72211404-11365400-34cb-11ea-9421-a5d0650b68ac.png)
 
-Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un Pull Request a la rama del subsistema del que forma parte, dichos Pull Request deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. 
+Una vez desarrollada la nueva funcionalidad o mejora por parte del desarrollador, debe realizar un Pull Request a la rama del subsistema del que forma parte, dichos Pull Request deben seguir la misma plantilla que para los commits. Tras crearlo, los miembros del equipo encargados de la revisión comprobarán que cumplen con los estándares previstos y que pasen las comprobaciones de integración contínua y de calidad del código. Por último y tras aceptar los cambios, el coordinador del subsitema realizará el merge de la rama `feature `a la rama `voting`. Cabe destacar que el encargado de la nueva funcionalidad o mejora, tras hacer merge de su rama `feature `a la rama `voting `, debe comprobar el correcto funcionamiento del código implementado en la última rama. 
 
 Ejemplo de [pull request](https://github.com/decide-dialga/decide/pull/125) creado desde la rama voting:
 
