@@ -37,7 +37,13 @@ Foto | Nombre | Cargo(s) | Ponderación
 12. [Conclusiones y trabajo futuro](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Documento-del-proyecto#12--conclusiones-y-trabajo-futuro)
 
 ## 1.- Resumen ejecutivo
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+Los nuevas funcionalidades que hemos decido implementar hacen que el sistema sea más
+adaptable a las necesidades de las personas, ya que hemos empleados distintos modos
+para la visualización de las gráficas, distintos tipos de gráficos, un interfaz 
+bastante intuitiva para el usuario. 
+
+Hemos seguido unas pautas comunes para todos los equipos en cuanto a la gestión de 
+incidencias, la gestión de código, la gestión de integración y el despliegue continuo 
 
 ## 2.- Indicadores del proyecto
 
