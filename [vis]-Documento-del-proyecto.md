@@ -82,7 +82,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 41 | 17 | 326++ 97-- | 4 | 8 | Dark mode & cookie
-[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
+[Garrido Domínguez, Sergio](https://github.com/iSergio97) | 29 | 8 | 217++ 19-- | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | XX | YY | ZZ | II | Social share data & travis configuration
@@ -135,7 +135,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 27 horas (20+0+3+4)
+  * **Horas**: 29 horas (20+2+3+4)
   * **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
@@ -163,7 +163,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 30 (19+4+2+5) Horas
   * **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
-  * **LoC**: 308++  46--
+  * **LoC**: 308++ 46--
   * **Tests**: 0
   * **Issues**: 5 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3AMikhadelAguila)
     
