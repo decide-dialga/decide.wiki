@@ -59,7 +59,91 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 ## 4.- Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+Los miembros del equipo han optado por usar sistemas operativos basados en GNU/Linux. La mayoría de los miembros han usado _Oracle Virtual Box 5.2.28_ donde se han instalado
+_Ubuntu Server 18.04 LTS_ , uno de los integrantes al usar de manera local una distribución de Linux llamada _Manjaro 18.1.4_ ha optado por realizar los desarrollos en dicho sistema.
+
+En todos estos sistemas operativos se han instalado las siguientes herramientas:
+
+* Python 3
+
+`sudo apt install python3`
+
+* [Visual Studio Code IDE](https://code.visualstudio.com/)
+* [Pycharm 2019.2](https://www.jetbrains.com/pycharm/download/#section=linux) y [Pycharm 2019.3.1](https://www.jetbrains.com/pycharm/download/#section=linux)
+* [PostgreSQL](https://www.postgresql.org/)
+
+Pasos para su instalación:
+1. `sudo apt update`
+2. `sudo apt install postgresql postgresql-contrib`
+
+* [Git](https://git-scm.com/download/linux)
+
+Pasos para su instalación:
+
+1. `apt-get install git`
+
+Configuramos nuestra cuenta:
+
+1. `git config --global user.name "user_name"`
+2. `git config --global user.email email@domain.com`
+ 
+Tras instalar todas las anteriores herramientas, es momento para traernos el repositorio de código donde se almacena el proyecto a nuestra máquina de desarrollo. Para este caso, vamos
+a hacer un `clone` del repositorio actual usando el comando:
+
+`git clone https://github.com/decide-dialga/decide.git`
+
+Una vez obtenidos todos los archivos del proyecto, pasamos a ejecutar nuestro proyecto, para esto,
+podemos usar dos herramientas: [Docker](https://www.docker.com/) o [Entornos Virtuales](http://docs.python.org.ar/tutorial/3/venv.html).
+
+### Docker
+Si nos decantamos por usar Docker, debemos de seguir esta [guía](https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-16-04-es) 
+donde nos explica como instalarlo. Una vez instalado, realizamos las siguientes acciones:
+
+1. Nos movemos al directorio `docker` usando:
+`cd docker' 
+2. Levantamos el contenedor docker usando:
+`docker-compose up -d`
+3. Tras esto, podemos acceder al proyecto poniendo la url
+`http://10.5.0.1:8000/admin`
+
+### Entornos Virtuales
+Para desplegar Decide en el entorno virtual lo primero que debemos hacer es:
+
+1. Crear un espacio virtual
+
+ `python3 -m venv <myenvname>`
+
+2. Cambiar a un espacio virtual
+
+`source bin/activate`
+
+3. Creamos en el directorio decide/decide un archivo local_settings.py con estructura similar a esta:
+
+![image](https://user-images.githubusercontent.com/36482719/72225284-f4aa2280-3583-11ea-9c77-b9fbcef4447f.png)
+
+4. Tras esto, debemos de instalar las dependencias que están el fichero _requirements.txt_ existente en el directorio raíz del proyecto:
+
+`pip install -r requirements.txt`
+
+5. A continuación debemos crear la base de datos con postgres:
+
+`sudo su - postgres`
+
+`psql -c "create user decide with password 'decide'"
+
+`psql -c "create database decide owner decide"
+
+6. Tras esto realizaremos las migraciones:
+
+`python ./manage.py makemigrations`
+
+`python ./manage.py migrate`
+
+7. Para terminar, creamos un super-usuario y ejecutamos el servidor:
+
+`python ./manage.py createsuperuser`
+
+`python ./manage.py runserver` 
 
 ## 5.- Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
