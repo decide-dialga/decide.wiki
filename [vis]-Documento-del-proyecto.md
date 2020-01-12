@@ -85,7 +85,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 20 | 8 | 236 | 0 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 30 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
-[Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
+[González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | XX | YY | ZZ | II | Social share data & travis configuration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
 A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
@@ -170,7 +170,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
   * **Horas**: 60 horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
+  * **Commits**: 7 [Historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
   * **Tests**: 0
   * **Issues**:6 [Historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
@@ -241,7 +241,7 @@ A continuación, explicaremos los cambios que hemos desarrollado dentro del mód
 
 	 ![](https://i.imgur.com/aqlUI2K.png)
 
--	**Social Share data:** Se ha implementado la opción de poder compartir mediante redes sociales (Facebook , Twitter, Email, Telegram, Linkedin, Reddit, Slack, Whatsapp), para esto se ha utilizado la tecnología de JavaScript para realizarlo y ha sido implementada por [Pedro Agustín Agustín González](https://github.com/pedroswe) 
+-	**Social Share data:** Se ha implementado la opción de poder compartir mediante redes sociales (Facebook , Twitter, Email, Telegram, Linkedin, Reddit, Slack, Whatsapp), para esto se ha utilizado JavaScript y ha sido implementado por [Pedro Agustín González Valiñas](https://github.com/pedroswe) 
 
 	![](https://i.imgur.com/IcuPLsa.png)
 
@@ -311,9 +311,9 @@ Aquí vemos un ejemplo de un pull request con los tests ejecutados de forma acer
 
 Los seis miembros del equipo Decide-Dialga-Visualización usan la misma configuración para el entorno de desarrollo. Se decidió plantearlo de dicha forma para evitar problemas posteriores o, en caso de surgir algún inconveniente, tener la misma configuración para evitar tener que lidiar con diferentes entornos para cada miembro.
 
-La configuración del entorno de desarrollo que se utiliza para todos los integrantes es Windows 10 como sistema operativo host, Oracle VitualBox en su versión 6.0 como software de virtualización ejecutándose en Windows 10 y Ubuntu Server en su versión 18.04.03 LTS ejecutándose en VirtualVox.
+La configuración del entorno de desarrollo que se utiliza para todos los integrantes es Windows 10 como sistema operativo host, Oracle VitualBox en su versión 6.0 como software de virtualización para una máquina virtual de Ubuntu Server en su versión 18.04.03 LTS.
 
-Para tener un acceso más controlado a la consola, se utiliza el cliente SSH PuTTY en su versión 0.73 para conectar Windows 10 con Ubuntu Server. De esta forma, se puede hacer scroll en la consola para ver el historial de comandos y respuestas del sistema operativo. El proyecto Decide se ejecuta en Ubuntu Server haciendo uso de la virtualización de Python para probar los cambios en tiempo real, a medida que se va añadiendo código.
+Para tener un acceso más controlado a la consola, se utiliza el cliente de SSH PuTTY en su versión 0.73 para conectar Windows 10 con Ubuntu Server. De esta forma, se puede hacer scroll en la consola para ver el historial de comandos y respuestas del sistema operativo. El proyecto Decide se ejecuta en Ubuntu Server haciendo uso de la virtualización de Python para probar los cambios en tiempo real.
 
 En cuanto a la forma de editar el código fuente y visualizar los cambios realizados en Decide, se ha decidido crear una carpeta compartida entre el sistema operativo host y Ubuntu Server. Esto permite clonar el repositorio de Decide dentro de dicha carpeta y poder editarla desde el sistema operativo host haciendo uso del editor de código o IDE que cada miembro del equipo desarrollo prefiera, al no depender de Ubuntu para ello. Cinco miembros del equipo usan Visual Studio Code para la edición de código y el restante utiliza WebStorm. Para visualizar los cambios que se van haciendo sobre el código se puede utilizar cualquier navegador web en el sistema host, accediendo a una ruta que se explicará con más detalles a continuación.
 
