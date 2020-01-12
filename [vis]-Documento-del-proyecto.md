@@ -48,7 +48,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 44 | 8 | 217++ 19-- | 2 | 4 | Voting representation in charts
 [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 32 | 2 | 100++ 21-- | 0 | 2 | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 43 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
-[González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | 7 | YY | 0 | 6 | Social share data & travis configuration
+[González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | 7 | 600 ++  94 -- | 0 | 6 | Social share data & travis configuration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
 A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
