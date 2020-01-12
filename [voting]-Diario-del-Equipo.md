@@ -78,7 +78,7 @@ Acta correspondiente a la sexta reunión del equipo celebrada el día 10/01/2020
 * Acuerdos tomados:
      * Acuerdo 2020-01-10.A1: Se acuerda que el miembro Antonio Nolé Anguita será el encargado de realizar los apartados de _Resumen ejecutivo_, _Descripción del sistema_ y _Gestión de las incidencias_.
      * Acuerdo 2020-01-10.A2: Se acuerda que el miembro Carlos Albalat Heredia será el encargado de realizar los apartados de _Visión global del proceso de desarrollo_, _Gestión de la construcción e integración continua_ y _Ejercicio de propuesta de cambio_.
-     * Acuerdo 2020-01-10.A3: Se acuerda que el miembro Fernando Manuel Ruiz Pliego será el encargado de realizar los apartados de _Gestión del código fuente_, _Gestión de liberaciones, despliegue y entrega_ y _Conclusiones y trabajo futuro_.
+     * Acuerdo 2020-01-10.A3: Se acuerda que el miembro Fernando Manuel Ruiz Pliego será el encargado de realizar los apartados de _Entorno de desarrollo_, _Gestión del código fuente_, _Gestión de liberaciones, despliegue y entrega_ y _Conclusiones y trabajo futuro_.
      * Acuerdo 2020-01-10.A4: Se acuerda el cambio de formato del Diario del Equipo para seguir en la misma línea con el Diario de trabajo común del equipo Decide-Dialga.
      * Acuerdo 2020-01-10.A5: Se acuerda la fecha de la siguiente reunión, previa a la entrega del tercer milestone.
 
