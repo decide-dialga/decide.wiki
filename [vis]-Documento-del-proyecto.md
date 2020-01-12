@@ -83,7 +83,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 59 | 12 | 295++ 70-- | 0 | 11 | User-friendly interface
 [Guerrero Ramírez, Alberto](https://github.com/albfree) | 57 | 17 | 326++ 97-- | 4 | 8 | Dark mode & cookie
 [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 44 | 8 | 217++ 19-- | 2 | 4 | Voting representation in charts
-[Ruiz Briones, Carlos](https://github.com/carlosrb96) | HH | XX | YY | ZZ | II | Export voting results
+[Ruiz Briones, Carlos](https://github.com/carlosrb96) | 32 | 2 | 100++ 21-- | 0 | 2 | Export voting results
 [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila) | 43 | 10 | 308++ 46-- | 0 | 5 | Colorblind mode
 [González Valiñas, Pedro Agustín ](https://github.com/pedroswe) | 60 | XX | YY | ZZ | II | Social share data & travis configuration
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
@@ -145,18 +145,11 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
   * **Incremento:** Exportar los resultados de las votaciones.
-  * **Horas**: 60 horas
-  * **Commits**: 3 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
-  * **LoC**: 240
-  * **Tests**:
-    * Test 1 (Tipo): Descripción del test 
-    * Test 2 (Tipo): Descripción del test 
-    * Test 3 (Tipo): Descripción del test 
-    * Test 4 (Tipo): Descripción del test 
-    * Test 5 (Tipo): Descripción del test 
-    * Test 6 (Tipo): Descripción del test 
-  * **Issues**:
-    * Issue [#1](http), Issue [#2](http), Issue [#3](http), Issue [#4](http), Issue [#5](http), Issue [#6](http)
+  * **Horas**: 32 horas (15 + 17)
+  * **Commits**: 2 [Historial commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
+  * **LoC**: 100++ 21--
+  * **Tests**: 0
+  * **Issues**: 3 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3Acarlosrb96)
   
 * **Miembro del equipo:** [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
