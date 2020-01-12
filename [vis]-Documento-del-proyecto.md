@@ -377,7 +377,25 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 
 ## 11.- Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Se va a describir el procedimiento a seguir para realizar un cambio en Decide-Dialga-Visualizacion. A modo de ejemplo, se va a utilizar la issue Adaptar los botones desplegables al modo oscuro (issue #74).
+
+Los pasos que se deben seguir son los siguientes:
+
+* Una vez se haya acordado con los miembros de equipo la implementación del cambio, se procede a crear un issue, se le asigna dicha issue a quién vaya a desarrollar el cambio, se añaden las etiquetas que correspondan, se añade a un milestone concreto y al tablero de GitHub Projects en la columna To do.
+
+* Se crea una rama llamada vis-feature/nombreDeLaFeature y se trabaja sobre dicha rama.
+
+* Cuando se comience a desarrollar la issue por la persona que lo tenga asignado debe mover a la columna In progress de GitHub Projects la tarea en cuestión.
+
+* Cuando se haya realizado el cambio, se debe comprobar que funciona correctamente desplegando la aplicación en el entorno virtual de Python y probándolos, como se explica en el apartado Entorno de desarrollo.
+
+* Una vez se haya comprobado el buen funcionamiento del cambio, se realiza el commit y en la descripción del commit se pone Closes #IDNumber (en IDNumber la id de la issue creada en el primer paso)
+
+* Se crea un Pull Request desde la rama creada en el segundo paso hacia la rama vis. En revisores se asigna a Sergio Ortiz y a Pedro.
+
+* Una vez los revisores hayan aprobado el Pull Request y resuelto los posibles conflictos aceptan al merge hacia la rama vis.
+
+* Para terminar, se cierra la issue y la implementación del cambio queda completada.
 
 ## 12.- Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
