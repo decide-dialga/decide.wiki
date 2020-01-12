@@ -51,10 +51,10 @@ Foto | Nombre | Ponderación
 <img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 10
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
-* [Sistema desplegado](https://loquesea.com.es) 
-* [Diario del equipo Dialga-Visualización](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Diario-del-Equipo) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
+* [Diario del equipo Decide-Dialga-Visualización](https://github.com/decide-dialga/decide/wiki/%5Bvis%5D-Diario-del-Equipo) 
+* [Página principal de la wiki Decide-Dialga](https://github.com/decide-dialga/decide/wiki)
+* [Wiki EGC 2019/2020](https://1984.lsi.us.es/wiki-egc/index.php/2019/2020) 
 
 # Apartados del documento
 ## Índice
@@ -88,9 +88,34 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Agustín González, Pedro Agustín ](https://github.com/pedroswe) | HH | XX | YY | ZZ | II | Social share data
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 ### 2.1.- Evidencias de los indicadores
+A continuación se muestran enlaces de las evidencias de estos indicadores o la forma de la que se han calculado.
+
+#### 2.1.1.- Cálculo de LoC
+Para **obtener** el número exacto de **LoC** se ha ejecutado el comando `git log --author="username" --pretty=tformat: --numstat`, el cual muestra una lista que sigue el siguiente formato: 
+
+`AA EE Archivo`
+* AA: Líneas de código añadidas
+* EE: Líneas de códigos eliminadas
+* Archivo: Archivo dónde se han producido los cambios 
+
+De esta lista se descartan commits del tipo: revert, merge o aquellos que añaden bibliotecas externas, entre otros..., para que el número de líneas de código solo sean aquellas líneas válidas para este indicador. Posteriormente, se suman manualmente las líneas añadidas _(AAt)_ y las líneas eliminadas _(EEt)_ totales , representándolo en este documento como: `AAt++ EEt--`
+
+#### 2.1.2.- Cálculo de horas
+Debido a que se han utilizando distintas herramientas para hacer el cálculo de horas, se procederá a hacer un desglose según los siguientes parámetros: 
+* **Desarrollo:** Horas en las que se ha estado creando o borrando líneas de código.
+* **Organización:** Horas en las que se ha estado gestionando la organización del equipo o reuniones.
+* **Gestión de código:** Horas en las que se ha estado creando incidencias, commits, revisiones o resolviendo conflictos.
+* **Documentación:** Horas en las que se ha estado escribiendo documentación.
+
+Para representarlo de una forma compacta se sigue el siguiente patrón:
+
+`XX Horas (Desarrollo+Organizacion+Gest.Codigo+Documentación)`,
+ 
+por ejemplo: _57 Horas (40+4+6+7)_
+
 * **Miembro del equipo:** [Ortiz Aguilar, Sergio](https://github.com/serortagu)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 60 Horas
+  * **Horas**: 59 Horas (25+14+12+8)
   * **Commits**: 12 - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=serortagu)
   * **LoC**: 295++  70--
   * **Tests**: 0
