@@ -130,14 +130,6 @@ Por ejemplo: _57 Horas (40+4+6+7)_
   * **Tests**: 0
   * **Issues**: 6 [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos.
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros.
-  * Test: solo contar los test realizados por el equipo nuevos.
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo.
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto.
-
-
 ## 3.- Integración con otros equipos
 Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Dialga, La integración entre los equipos es mediante un repositorio común denominado [Dedice-dialga](https://github.com/decide-dialga/decide).
 Está integración se ha hecho posible gracias a los coordinadores de cada grupo que han tenido reuniones periódicas para establecer y coordinar correctamente el repositorio.
@@ -200,8 +192,7 @@ A continuación, explicaremos los cambios que hemos desarrollado dentro del mód
 
 	![](https://i.imgur.com/IcuPLsa.png)
 
-## 5.- Visión global del proceso de desarrollo
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+## 5.- Visión global del proceso de desarrollo 
 
 Cuando un componente del equipo, o el equipo en sí, decide realizar un cambio, debe plantear si ese cambio tiene alguna repercusión en alguno de los otros grupos con los que se ha integrado. 
 En el caso de que eso ocurra, el equipo debe seguir los siguientes pasos para proponerlo y que se acepte o rechace.
