@@ -35,12 +35,6 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) | 50 | [18](https://github.com/decide-dialga/decide/commits/voting?author=ferruipli) | 193 | 4 | [4](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Aferruipli+) |  Procesamiento del fichero de candidatos para el senado
 **TOTAL** | 153.59  | 50| 604 | 4 | 16 | 
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
 Se ha realizado una integración completa con todos los subsistemas que conforman el equipo Decide-Dialga. Estos subsistemas son: 
