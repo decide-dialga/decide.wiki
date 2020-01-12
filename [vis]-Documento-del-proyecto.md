@@ -124,8 +124,8 @@ Por ejemplo: _57 Horas (40+4+6+7)_
     
 * **Miembro del equipo:** [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
-  * **Horas**: 60 horas
-  * **Commits**: XX - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
+  * **Horas**: 62 (22+17+10+13) horas
+  * **Commits**: 7 - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
   * **Tests**: 0
   * **Issues**: 6 - [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
