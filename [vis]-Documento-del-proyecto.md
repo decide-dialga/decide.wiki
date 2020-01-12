@@ -264,9 +264,9 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 
 # Version control clients
 
-| GitBash | GitKraken |
-|---------|-----------|
-|[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-git-)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-gitkraken)|
+| GitBash | GitKraken | Sourcetree |
+|---------|-----------|------------|
+|[<img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-git-)|[<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-keif-teal-sq.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-gitkraken)|[<img src="https://i.imgur.com/1dN9Bfg.jpg" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-gitkraken)|
 
 ## 7.- Gestión de incidencias [COMÚN] (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
