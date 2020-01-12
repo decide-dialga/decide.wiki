@@ -34,7 +34,7 @@ Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuan
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Albalat Heredia, Carlos](https://github.com/cramersito) | HH | XX | YY | ZZ | II | Descripción breve 
+[Albalat Heredia, Carlos](https://github.com/cramersito) | HH | [13](https://github.com/decide-dialga/decide/commits/voting?author=cramersito) | YY | ZZ | II | Descripción breve 
 [Nolé Anguita, Antonio](https://github.com/antnolang) | HH | XX | YY | ZZ | II | Procesamiento del fichero de candidatos para el senado
 [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
