@@ -174,9 +174,27 @@ Dentro del repositorio se encuentran:
 - [decide-dialga-visualizer](https://github.com/orgs/decide-dialga/teams/decide-dialga-visualizer) - [Ortiz Aguilar, Sergio](https://github.com/serortagu) (coordinador)
 - [decide-dialga-voting](https://github.com/orgs/decide-dialga/teams/decide-dialga-voting) - [Nolé Anguita, Antonio](https://github.com/antnolang) (coordinador)
 
-## 4.- Descripción del sistema (1.500 palabras aproximadamente)
+## 4.- Descripción del sistema 
+El proyecto Decide-Dialga es una aplicación de sistema de voto que responde a la necesidad de la toma de decisiones. Dicha aplicación está basada en el framework de Django. El proyecto está subdividido en distintos módulos independientes (ya que cada módulo no depende de un lenguaje especifico y esto facilita las tareas) que están conectados entre sí mediante una API.
+En el siguiente esquema se puede ver los módulos que componen Decide.
 
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+![](https://i.imgur.com/PIKHBHp.png)
+
+A continuación, describimos la función que realiza cada uno de los módulos:
+-	**Auth:** Controla toda la autenticación del sistema y sus votantes, en la primera versión del sistema funcionaba con usuario/contraseña.
+-	**Censo:** Controla quién puede votar y quién ha votado, está relacionado directamente con el módulo de Auth.
+-	**Votación:** Controla todo lo relacionado a las votaciones: las preguntas, las opciones que puede tener estas mismas, y su tipo de voto (si puede ser simple, de elección múltiple o por peso). Además de controlar el inicio, el fin y el recuento de los resultados de cada votación.
+-	**Cabina:** Controla en lugar donde entrará el votante para emitir su voto.
+-	**Mixnet:** Módulo encargado de la parte criptográfica. Esté modulo seria una red de ordenadores (1 a n) que generan una clave compartida en la que sólo se podrán descifrar los votos una vez todos se pongan de acuerdo. 
+-	**PostProc:** Módulo encargado del postprocesado de los votos, se encargan de desarrollar un resultado coherente al tipo de votación aplicando una serie de reglas necesarias dependiendo del tipo de votación que se ha realizado. Entre sus reglas podemos encontrar las siguientes: simple, ley de paridad o ley de d’Hont, entre otras.
+-	**Visualización:** Módulo encargado principalmente del frontend de la aplicación, que se encargará de representar los resultados obtenidos mediante tablas o gráficas de manera visual. 
+-	**Store:** Se encarga del almacenamiento de los datos en la base de datos.
+
+Los cambios que hemos realizado son:
+* Implementación de una interfaz de Login, SignUp, cambio de contraseña y gestión de emails
+* Implementación de plantillas personalizadas para las funcionalidades arriba comentadas
+* Modificación del modelo de usuario estandar. Se ha creado un modelo de usuario personalizado con varios emails.
+* Integración del sistema con GitHub y con Facebook
 
 ## 5.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
