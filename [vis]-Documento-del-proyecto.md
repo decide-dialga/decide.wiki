@@ -48,7 +48,7 @@ Foto | Nombre | Cargo(s) | Ponderación
 <img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | Revisor y desarrollador| 10
 <img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="auto"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | Desarrollador | 10
 <img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="auto"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | Coordinador, revisor y desarrollador| 10
-<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="auto"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | Desarrollador | 10
+<img src="https://i.imgur.com/WYw39ew.png" width="75px" height="auto"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | Desarrollador | 10
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
 * [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/) 
