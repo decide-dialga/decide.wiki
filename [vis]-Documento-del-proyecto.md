@@ -135,7 +135,7 @@ por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
-  * **Horas**: 20
+  * **Horas**: 27(20+0+3+4)
   * **Commits**: 8 [Historial commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
