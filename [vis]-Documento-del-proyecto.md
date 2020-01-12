@@ -123,7 +123,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
-  * **Horas**: 50 horas (20+1+14+6)
+  * **Horas**: 41 horas (20+1+14+6)
   * **Commits**: 16 [Historial commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 240
   * **Tests**:
