@@ -53,6 +53,28 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## 2.- Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
+El subsistema Voting se encarga de la administración de los votos, preguntas y respuestas.
+
+Comentar que  Voting está relacionado con prácticamente todas los demás subsistemas de Decide, ya que al testear Voting se realiza prácticamente todo el proceso de la aplicación. Empezando por la creación de la propia votación hasta el recuento de los votos almacenados(posprocesado). 
+
+Los cambios realizados son los siguientes:
+
+1. Introducir las votaciones del senado mediante un fichero creado previamente, el cual es procesado y como resultado crea las votaciones necesarias. 
+
+2. Método auxiliar para comprobar que efectivamente el fichero cumple con los requisitos comprendidos en el pliego de condiciones mencionado en el siguiente apartado de este documento.
+
+3. Eliminación de votos asociados a una votación eliminada previamente.
+
+4. Denegar la opción de poder crear un censo cuyo atributo voting_id no exista.
+
+5. Corregir un bug que al asignarles el mismo id a dos questionoption, en cabina se comportaba de manera inusual sin saber que questionoption debe seleccionar.
+
+6. Arreglar métricas de Codacy.
+
+7. Al crear una votación te redirije a un formulario para introducir el fichero excel creado previamente.
+
+
+
 ## 3.- Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
