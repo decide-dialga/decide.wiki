@@ -6,16 +6,15 @@
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
-* [Apellidos, Nombre](https://github.com/user)
-* [Apellidos, Nombre](https://github.com/user)
-* [Apellidos, Nombre](https://github.com/user)
-* [Apellidos, Nombre](https://github.com/user)
-* [Apellidos, Nombre](https://github.com/user)
+* [Albalat Heredia, Carlos](https://github.com/cramersito) 10
+* [Nolé Anguita, Antonio](https://github.com/antnolang) 10
+* [Ruiz Pliego, Fernando Manuel](https://github.com/ferruipli) 10
 
 ## Enlaces de interés:
-* [Repositorio de código](https://)
-* [Sistema desplegado](https://)
-* [Otros enlaces de interés](https://)
+* [Repositorio de código](https://https://github.com/decide-dialga/decide)
+* [Sistema desplegado](https://decide-dialga-m3.herokuapp.com/)
+* [Diario del equipo](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Diario-del-Equipo)
+
 
 # Apartados del documento
 
