@@ -87,7 +87,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Guerrero Ramírez, Alberto](https://github.com/albfree)
   * **Incremento:** Modo oscuro y la creación/actualización de cookies para mantenerlo al recargar o salir de la aplicación.
   * **Horas**: 57 horas (23+17+11+6)
-  * **Commits**: 17 [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=albfree)
+  * **Commits**: 17 - [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=albfree)
   * **LoC**: 326++ 97--
   * **Tests**:
     * Test 1 (Vista): Se realiza una captura de pantalla después de hacer click en el botón de activación del modo oscuro para comprobar que se ha realizado el cambio con éxito.
@@ -99,7 +99,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Garrido Domínguez, Sergio](https://github.com/iSergio97)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 44 horas (20+17+3+4)
-  * **Commits**: 8 [Acceder a historial de commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
+  * **Commits**: 8 - [Acceder a historial de commits](https://github.com/decide-dialga/decide/commits?author=iSergio97)
   * **LoC**: 217++ 19--
   * **Tests**:
     * Test 1 (Vista): Se ha realizado un test que comprobaba si existía un canvas para ver los resultados de las votaciones (comentado pues existía problemas a la hora de ejecutar los test en travis).
@@ -109,7 +109,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Ruiz Briones, Carlos](https://github.com/carlosrb96)
   * **Incremento:** Exportar los resultados de las votaciones.
   * **Horas**: 32 horas (15 + 17)
-  * **Commits**: 2 [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
+  * **Commits**: 2 - [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=carlosrb96)
   * **LoC**: 100++ 21--
   * **Tests**: 0
   * **Issues**: 3 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?q=is%3Aissue+is%3Aclosed+assignee%3Acarlosrb96)
@@ -117,7 +117,7 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [Del Águila Sánchez, Mikhael Ekadasi](https://github.com/MikhaDelAguila)
   * **Incremento:** Maquetación de una interfaz de usuario amigable y responsive para la vista de visualización.
   * **Horas**: 43 (19+17+2+5) Horas
-  * **Commits**: 10 [Historial commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
+  * **Commits**: 10 - [Acceder al historial de commits](https://github.com/decide-dialga/decide/commits?author=MikhaDelAguila)
   * **LoC**: 308++ 46--
   * **Tests**: 0
   * **Issues**: 5 - [Acceder al historial de issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3AMikhadelAguila)
@@ -125,10 +125,10 @@ Por ejemplo: _57 Horas (40+4+6+7)_
 * **Miembro del equipo:** [González Valiñas, Pedro Agustín](https://github.com/pedroswe)
   * **Incremento:** Compartir información de la votación por redes sociales.
   * **Horas**: 60 horas
-  * **Commits**: XX [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
+  * **Commits**: XX - [Acceder al historial commits](https://github.com/decide-dialga/decide/commits?author=pedroswe)
   * **LoC**: 240
   * **Tests**: 0
-  * **Issues**: 6 [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
+  * **Issues**: 6 - [Acceder al historial issues](https://github.com/decide-dialga/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+author%3Apedroswe)
 
 ## 3.- Integración con otros equipos
 Se ha decidido integrarse conjuntamente todo los equipos que conforman Decide-Dialga, La integración entre los equipos es mediante un repositorio común denominado [Dedice-dialga](https://github.com/decide-dialga/decide).
