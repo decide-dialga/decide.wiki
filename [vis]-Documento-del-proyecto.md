@@ -221,7 +221,7 @@ Los seis miembros del equipo Decide-Dialga-Visualización usan la misma configur
 
 La configuración del entorno de desarrollo que se utiliza para todos los integrantes es Windows 10 como sistema operativo host, Oracle VitualBox en su versión 6.0 como software de virtualización ejecutándose en Windows 10 y Ubuntu Server en su versión 18.04.03 LTS ejecutándose en VirtualVox.
 
-Para tener un acceso más controlado a la consola, se utiliza el cliente SSH Putty en su versión 0.73 para conectar Windows 10 con Ubuntu Server. De esta forma, se puede hacer scroll en la consola para ver el historial de comandos y respuestas del sistema operativo. El proyecto Decide se ejecuta en Ubuntu Server haciendo uso de la virtualización de Python para probar los cambios en tiempo real, a medida que se va añadiendo código.
+Para tener un acceso más controlado a la consola, se utiliza el cliente SSH PuTTY en su versión 0.73 para conectar Windows 10 con Ubuntu Server. De esta forma, se puede hacer scroll en la consola para ver el historial de comandos y respuestas del sistema operativo. El proyecto Decide se ejecuta en Ubuntu Server haciendo uso de la virtualización de Python para probar los cambios en tiempo real, a medida que se va añadiendo código.
 
 En cuanto a la forma de editar el código fuente y visualizar los cambios realizados en Decide, se ha decidido crear una carpeta compartida entre el sistema operativo host y Ubuntu Server. Esto permite clonar el repositorio de Decide dentro de dicha carpeta y poder editarla desde el sistema operativo host haciendo uso del editor de código o IDE que cada miembro del equipo desarrollo prefiera, al no depender de Ubuntu para ello. Cinco miembros del equipo usan Visual Studio Code para la edición de código y el restante utiliza WebStorm. Para visualizar los cambios que se van haciendo sobre el código se puede utilizar cualquier navegador web en el sistema host, accediendo a una ruta que se explicará con más detalles a continuación.
 
@@ -234,7 +234,7 @@ A continuación, se procede a enumerar los pasos a seguir para tener el entorno 
 3.	Importar la imagen de Ubuntu Server versión 18.04.03 LTS en VirtualBox
 4.	Arrancar Ubuntu Server desde VirtualBox, configurar usuario y contraseña e instalar Python
 5.	Configurar un mapeo de puertos desde VirtualBox para la imagen de Ubuntu, de forma que se pueda conectar posteriormente mediante un cliente de SSH a Windows 10
-6.	Instalar el cliente SSH Putty y conectarse mediante un puerto configurado en el paso anterior (es un paso opcional puesto que se puede usar la consola del Ubuntu Server que está siendo virtualizado pero se recomienda para agilizar el desarrollo)
+6.	Instalar el cliente SSH PuTTY y conectarse mediante un puerto configurado en el paso anterior (es un paso opcional puesto que se puede usar la consola del Ubuntu Server que está siendo virtualizado pero se recomienda para agilizar el desarrollo)
 7.	Configurar la carpeta compartida (en cualquier lugar del ordenador aunque se recomienda una ruta específica para que todos los miembros del equipo tengan la misma configuración)
 8.	Colocar el entorno virtual de Python en la ruta elegida en el paso anterior
 9.	Clonar el repositorio de Decide-Dialga en la carpeta compartida creada en el paso 7 (https://github.com/decide-dialga/decide.git)
