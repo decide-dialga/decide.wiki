@@ -41,13 +41,14 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 * Milestone en el que se entrega la documentación: M3
 
 ## Miembros del equipo
-* [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila): 10
-* [Garrido Domínguez, Sergio](https://github.com/iSergio97): 10
-* [González Valiñas, Pedro Agustín](https://github.com/pedroswe): 10
-* [Guerrero Ramírez, Alberto](https://github.com/albfree): 10
-* [Ortiz Aguilar, Sergio](https://github.com/serortagu): 10
-* [Ruiz Briones, Carlos](https://github.com/carlosrb96): 10
-
+Foto | Nombre | Ponderación
+:-------------: | ------------- | :-------------: |
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [del Águila Sánchez, Mikhael](https://github.com/MikhadelAguila) | 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [Garrido Domínguez, Sergio](https://github.com/iSergio97) | 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [González Valiñas, Pedro Agustín](https://github.com/pedroswe) | 10
+<img src="https://i.imgur.com/heCI0Qz.png" width="75px" height="75px"/> | [Guerrero Ramírez, Alberto](https://github.com/albfree) | 10
+<img src="https://i.imgur.com/uH3f5Uu.png" width="75px" height="75px"/> | [Ortiz Aguilar, Sergio](https://github.com/serortagu) | 10
+<img src="https://i.imgur.com/wK1SyaC.png" width="75px" height="75px"/> | [Ruiz Briones, Carlos](https://github.com/carlosrb96) | 10
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-dialga/decide) 
 * [Sistema desplegado](https://loquesea.com.es) 
