@@ -222,19 +222,19 @@ A continuación, describimos la función que realiza cada uno de los módulos:
 
 A continuación, explicaremos los cambios que hemos desarrollado dentro del módulo de Visualización:
 
--	**User – friendly interface:** Se ha realizado una interfaz amigable con el usuario, en la cual podemos observar claramente la información proporcionada. Para este desarrollo se ha utilizado la tecnología [Boostrap 4](https://getbootstrap.com/) para darle esa forma ordenada. Está mejora ha sido implementada por [Sergio Ortiz Aguilar](https://github.com/serortagu)
+-	**User – friendly interface:** Se ha realizado una interfaz amigable con el usuario, en la cual podemos observar claramente la información proporcionada. Para este desarrollo se ha utilizado la tecnología [Boostrap 4](https://getbootstrap.com/) para darle esa forma ordenada. Esta mejora ha sido implementada por [Sergio Ortiz Aguilar](https://github.com/serortagu)
 
 	![](https://i.imgur.com/wg7KrmU.png)
 
--	**Dark mode:** Se ha desarrollado el Dark Mode que cambia la interfaz a modo oscuro, para esto se ha empleado la tecnología JavaScript para desarrollar esta mejora. Está mejora ha sido implementada por [Alberto Guerrero Ramírez](https://github.com/albfree)
+-	**Dark mode:** Se ha desarrollado el Dark Mode que cambia la interfaz a modo oscuro, para esto se ha empleado la tecnología JavaScript para desarrollar esta mejora. Esta mejora ha sido implementada por [Alberto Guerrero Ramírez](https://github.com/albfree)
 
 	![](https://i.imgur.com/eE0JLc5.png)
 
--	**Voting representation in charts:** Se ha implementado en la interfaz un creador de gráficos mediante ChartJs para poder visualizar los datos obtenidos de las encuestas. Se ha usado la tecnología JavaScript y además de la librería [ChartJs](https://www.chartjs.org/) para desarrollar esta mejora. Está mejora ha sido implementada por [Sergio Garrido Domínguez](https://github.com/iSergio97)
+-	**Voting representation in charts:** Se ha implementado en la interfaz un creador de gráficos mediante ChartJs para poder visualizar los datos obtenidos de las encuestas. Se ha usado la tecnología JavaScript y además de la librería [ChartJs](https://www.chartjs.org/) para desarrollar esta mejora. Esta mejora ha sido implementada por [Sergio Garrido Domínguez](https://github.com/iSergio97)
 
 	![](https://i.imgur.com/wg7KrmU.png)
 
--	**Export voting results:** Se ha implementado la mejora de poder exportar los resultados obtenidos en formatos .csv y formato .pdf, Se ha usado la tecnología JavaScript además de la librería [jsPDF](https://github.com/MrRio/jsPDF) para desarrollar esta mejora. Está mejora ha sido implementada por [Carlos Ruiz Briones](https://github.com/carlosrb96) 
+-	**Export voting results:** Se ha implementado la mejora de poder exportar los resultados obtenidos en formatos .csv y formato .pdf, Se ha usado la tecnología JavaScript además de la librería [jsPDF](https://github.com/MrRio/jsPDF) para desarrollar esta mejora. Esta mejora ha sido implementada por [Carlos Ruiz Briones](https://github.com/carlosrb96) 
 	
 ![](https://i.imgur.com/WupuXEE.png)
 
