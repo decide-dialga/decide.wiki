@@ -254,13 +254,13 @@ En _media_ se encuentra la carpeta compartida que se creó anteriormente. Dentro
 # IDE
 | VScode | WebStorm |
 |--------|----------|
-|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|[<img src="https://i.imgur.com/pH3en1Q.png" width="90">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vscode-)|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Visual_Studio_Code_1.18_icon.svg/245px-Visual_Studio_Code_1.18_icon.svg.png" width="90">](https://code.visualstudio.com/)|[<img src="https://i.imgur.com/pH3en1Q.png" width="90">](https://www.jetbrains.com/webstorm/promo/?gclid=CjwKCAiApOvwBRBUEiwAcZGdGJTJN7RsaJWRsg3MibHdxYg0ViOdL1yU_ENYWwBwQl_EjtTYd2fdfxoCF8YQAvD_BwE&gclsrc=aw.ds)|
 
 # Tools and Technologies
 
 | VirtualBox | Ubuntu Server | PuTTY |
 |------------|---------------|-------|
-|[<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-virtualbox)|[<img src="https://i.imgur.com/OLYzzXu.png" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-vagrant)|[<img src="https://i.imgur.com/MT9T5HP.jpg" width="100">](https://github.com/pedroswe/laravel/wiki/Developer-Configuration-System#installing-homestead)|
+|[<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png" width="100">](https://www.virtualbox.org/)|[<img src="https://i.imgur.com/OLYzzXu.png" width="100">](https://ubuntu.com/download/server)|[<img src="https://i.imgur.com/MT9T5HP.jpg" width="100">](https://www.putty.org/)|
 
 # Version control clients
 
